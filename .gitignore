@@ -1,0 +1,40 @@
+# Local runtime, caches and editor files
+/runtime/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.log
+*.part
+*.tmp
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.env
+.env.*
+*.pem
+*.key
+
+# Personal deliverables and third-party video/data remain local
+*.pdf
+*.docx
+*.zip
+*.tar
+*.mp4
+*.mov
+/启动实验平台.cmd
+/code/data/
+/code/web/media/*
+!/code/web/media/examples.json
+
+# Images containing source RGB footage or personal reference footage
+/code/figures/real_examples.png
+/code/figures/clip_predictions.png
+/code/figures/demo_recognition.jpg
+/code/figures/demo_reextract.jpg
+/code/figures/ui_follow_*.jpg
+
+# Internal browser-flow record, not an experiment result
+/code/results/interaction_demo.json

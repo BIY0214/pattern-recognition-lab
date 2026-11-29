@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>八法五步拳 · 同侧跟练</title
+  ><link rel="stylesheet" href="/web/style.css" /><style>
+    body{padding:24px;max-width:1450px;margin:auto}.top{display:flex;justify-content:space-between;align-items:center}.tools{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}.duo{display:grid;grid-template-columns:1fr 1fr;gap:18px}.stage{height:470px;background:#121c2b;position:relative}.stage video,.stage canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}.stage canvas{pointer-events:none}.stage.mirrored video,.stage.mirrored canvas{transform:scaleX(-1)}.mirror-tools{display:flex;justify-content:space-between;margin-bottom:8px}.stage label{position:absolute;left:12px;top:12px;background:#17273bcc;color:white;padding:8px;z-index:2}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:18px 0}.metric{padding:20px;background:white;border:1px solid #dce2eb}.metric strong{display:block;font-size:30px;margin-top:10px}#history{width:100%;height:160px}.note{color:#63728a;line-height:1.8}#state{padding:14px;background:#e8eef8;margin:16px 0}progress{width:100%}#details{line-height:1.8}button{min-height:40px}@media(max-width:750px){body{padding:12px}.duo{grid-template-columns:1fr}.stage{height:350px}.metrics{grid-template-columns:1fr}}body.embedded{padding:0;max-width:none}body.embedded .top{display:none}body.embedded .tools{margin-top:0}body.embedded #selftest{display:none}
+  </style>
+  <div class="top">
+    <div><h1>八法五步拳 · 同侧跟练</h1></div>
+    <a href="/">返回分类实验</a>
+  </div>
+  <div class="tools">
+    <button id="analyze">分析参考视频</button><button id="camera">打开摄像头</button
+    ><label class="file-button"
+      >选择本人视频<input type="file" accept="video/*" id="upload" hidden /></label
+    ><button id="start" class="primary" disabled>倒计时并开始跟练</button
+    ><button id="stop" disabled>结束并分析</button><button id="close">关闭摄像头</button
+    ><button id="selftest">参考匹配自检</button>
+  </div>
+  <div id="state" role="status">正在读取参考状态…</div>
+  <progress id="progress" max="1" value="0"></progress>
+  <p id="progressText" class="note" aria-live="polite">参考已准备时无需重复分析</p>
+  <div class="duo">
+    <div>
+      <div class="mirror-tools">
+        <span>示范视频</span
+        ><button id="mirrorRef" aria-pressed="false">镜像：关</button>
+      </div>
+      <div class="stage" id="refStage">
+        <video
+          id="ref"
+          src="/web/media/bafa_reference.mp4?v=audio1"
+          playsinline
+          controls
+        ></video
+        ><canvas id="refPose"></canvas><label>示范</label>
+      </div>
+    </div>
+    <div>
+      <div class="mirror-tools">
+        <span>本人画面</span
+        ><button id="mirrorUser" aria-pressed="false">镜像：关</button>
+      </div>
+      <div class="stage" id="userStage">
+        <video id="user" playsinline muted controls></video
+        ><canvas id="userPose"></canvas><label>本人</label>
+      </div>
+    </div>
+  </div>
+  <div class="metrics">
+    <div class="metric">当前匹配<strong id="score">—</strong></div>
+    <div class="metric">动作时间差<strong id="lag">—</strong></div>
+    <div class="metric">已记录动作画面<strong id="count">0</strong></div>
+  </div>
+  <div class="panel">
+    <h2>本次跟练结果</h2>
+    <div id="details">完成后显示整体匹配、有效采样覆盖和关节差异。</div>
+    <div id="review"></div>
+    <div id="replayBox" hidden>
+      <p id="replayNote" class="note"></p>
+      <div class="duo">
+        <div class="stage">
+          <video
+            id="replayRef"
+            src="/web/media/bafa_reference.mp4?v=audio1"
+            playsinline
+            muted
+          ></video
+          ><canvas id="replayRefPose"></canvas><label>对应示范</label>
+        </div>
+        <div class="stage">
+          <video id="replayUser" playsinline muted></video
+          ><canvas id="replayUserPose"></canvas><label>本次动作</label>
+        </div>
+      </div>
+      <div class="tools">
+        <button id="replayPlay">播放对照</button><button id="replayPause">暂停</button
+        ><label
+          >速度
+          <select id="replaySpeed">
+            <option value="1">正常</option>
+            <option value="0.5">半速</option>
+          </select></label
+        >
+      </div>
+    </div>
+    <details>
+      <summary>查看评分曲线</summary>
+      <canvas id="history"></canvas>
+    </details>
+  </div>
+  <details>
+    <summary>比较方法说明</summary>
+    <p class="note">
+      计算依据：比较左右肘、膝、髋、肩共8个关节夹角。显示分=100×max(0,1−平均绝对角度差/60°)。结束后以共享播放时钟±4秒范围内的动态时间规整对齐，允许跟随延迟。60°是显示尺度，分数未按专业拳法成绩标定。此版本尚不评价手掌方向、发力、绝对朝向及步法空间轨迹。关键点不可见时不评分；低覆盖或提前结束只报告已观测片段。支持上半身或局部入镜，仅比较能够可靠跟踪的关节；未入镜部位不扣分，也不计入结果。摄像头与示范尽量采用相近拍摄方向。
+    </p>
+  </details>
+  <script type="module" src="/web/follow.js"></script>
+</html>

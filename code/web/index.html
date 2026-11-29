@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>动作完成质量识别</title>
+    <link rel="stylesheet" href="/web/style.css" />
+  </head>
+  <body>
+    <aside>
+      <div class="identity">动作完成质量识别</div>
+      <nav>
+        <button data-page="capture" class="active">识别工作台</button
+        ><button data-page="research">实验与比较</button
+        ><button data-page="mistakes">错误分析</button
+        ><button data-page="guide">方法与使用</button>
+      </nav>
+      <div class="aside-bottom"><span id="connection">连接本地服务…</span></div>
+    </aside>
+    <main>
+      <header><span id="breadcrumb">识别工作台</span></header>
+      <section id="capture" class="page active">
+        <div class="heading">
+          <div>
+            <h1>全身动作质量识别</h1>
+            <p>选择真实片段或使用摄像头，完成一次动作后比较模型。</p>
+          </div>
+          <span class="tag" id="sourceTag">真实标注视频</span>
+        </div>
+        <div class="toolbar">
+          <label
+            >动作<select id="exercise">
+              <option value="1">右臂侧平举</option>
+              <option value="6" selected>深蹲</option>
+              <option value="7">右肩后伸</option>
+              <option value="bafa">八法五步拳</option>
+              <option value="add-reference">＋ 添加更多动作…</option>
+            </select></label
+          ><label>模型 A<select id="modelA"></select></label
+          ><label>模型 B<select id="modelB"></select></label
+          ><button id="camera">打开摄像头</button
+          ><label class="file-button"
+            >上传视频<input id="uploadVideo" type="file" accept="video/*" /></label
+          ><button id="stopCamera" hidden>关闭摄像头</button>
+        </div>
+        <input id="referenceUpload" type="file" accept="video/*" hidden />
+        <div id="followWorkspace" hidden>
+          <iframe
+            id="followFrame"
+            title="动作视频对照"
+            allow="camera; autoplay"
+            style="width:100%;height:1500px;border:0"
+            src="about:blank"
+          ></iframe>
+        </div>
+        <div class="workspace-grid">
+          <div class="capture-content">
+            <div class="comparison-pair video-comparison">
+              <div class="video-panel">
+                <div class="pane-heading">参考视频</div>
+                <div class="video-stage">
+                  <video
+                    id="referenceVideo"
+                    controls
+                    playsinline
+                    preload="metadata"
+                    muted
+                    loop
+                  ></video
+                  ><canvas id="referenceOverlay"></canvas>
+                </div>
+                <div class="transport">
+                  <span id="referenceMeta">正在准备参考动作</span
+                  ><button id="referenceMirror" class="compact">镜像</button>
+                </div>
+              </div>
+              <div class="video-panel">
+                <div class="pane-heading">摄像头 / 本次视频</div>
+                <div class="video-stage">
+                  <video id="video" controls playsinline preload="metadata"></video
+                  ><canvas id="overlay"></canvas>
+                  <div id="videoState" class="video-state">正在载入真实片段</div>
+                </div>
+                <div class="transport">
+                  <span id="sampleMeta">选择下方片段</span
+                  ><button id="inputMirror" class="compact">镜像</button>
+                </div>
+              </div>
+            </div>
+            <p id="poseState" class="input-status">骨架准备中</p>
+            <div class="panel skeleton-comparison">
+              <div class="panel-title"><h2>骨架对照</h2></div>
+              <div class="comparison-pair">
+                <div>
+                  <div class="pane-heading">参考骨架</div>
+                  <canvas id="workReferenceSkeleton" class="pose-canvas"></canvas>
+                </div>
+                <div>
+                  <div class="pane-heading">本次骨架</div>
+                  <canvas id="workInputSkeleton" class="pose-canvas"></canvas>
+                </div>
+              </div>
+            </div>
+            <div class="action-bar">
+              <button id="playback">播放 / 暂停</button
+              ><button id="record">开始录制一次动作</button
+              ><button id="finish" class="primary" disabled>结束并识别</button
+              ><button id="predict" class="primary">识别完整样本</button
+              ><button id="reextract">从视频重提取姿态</button
+              ><span id="recordState">可以播放示例或开始录制</span>
+            </div>
+            <div class="panel">
+              <div class="panel-title"><h2>真实动作片段</h2></div>
+              <div id="examples" class="examples"></div>
+              <p class="small" id="annotation" hidden>
+                片段来自原始测试人员，视频与骨架属于同一次动作。
+              </p>
+            </div>
+            <div class="panel">
+              <div class="panel-title">
+                <h2>动作过程</h2>
+                <label
+                  >观察指标<select id="traceMetric">
+                    <option value="0">左肘夹角</option>
+                    <option value="1">右肘夹角</option>
+                    <option value="3">右膝夹角</option>
+                    <option value="7">右肩抬臂角</option>
+                    <option value="17">躯干前倾</option>
+                  </select></label
+                >
+              </div>
+              <canvas id="trace"></canvas>
+              <details>
+                <summary>曲线说明</summary>
+                <p>蓝线为本次动作，灰线为训练数据中的规范动作参考。</p>
+              </details>
+            </div>
+          </div>
+          <div class="result-column">
+            <div class="panel result-title" hidden>
+              <h2>同一输入的模型判断</h2>
+              <p id="resultContext">模型由验证集选择，点击识别查看结果。</p>
+            </div>
+            <div id="results"></div>
+            <div class="panel">
+              <h2>两次动作对照</h2>
+              <div id="previous">尚无历史结果</div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="research" class="page">
+        <div class="heading">
+          <div>
+            <h1>实验与比较</h1>
+            <p>按人员隔离训练、选参和测试，保留同一次动作的所有同步视角。</p>
+          </div>
+          <a href="/api/export/results.csv">导出结果 CSV ↗</a>
+        </div>
+        <div id="stats" class="stats"></div>
+        <div class="panel">
+          <div class="panel-title">
+            <h2>分类方法对照</h2>
+            <label
+              >动作<select id="researchExercise">
+                <option value="1">右臂侧平举</option>
+                <option value="6" selected>深蹲</option>
+                <option value="7">右肩后伸</option>
+              </select></label
+            >
+          </div>
+          <div class="table-scroll"><table id="benchmark"></table></div>
+        </div>
+        <div class="plot-grid">
+          <figure>
+            <img src="/figures/comparison.png" alt="分类方法比较" />
+            <figcaption>固定测试人员上的分类结果</figcaption>
+          </figure>
+          <figure>
+            <img src="/figures/loso.png" alt="跨人员实验" />
+            <figcaption>五折留一人员测试，每折独立验证选参</figcaption>
+          </figure>
+          <figure>
+            <img src="/figures/ablation.png" alt="特征消融" />
+            <figcaption>特征与坐标表示对照</figcaption>
+          </figure>
+          <figure>
+            <img src="/figures/viewpoint.png" alt="机位角度影响" />
+            <figcaption>不同观察角度下的测试表现</figcaption>
+          </figure>
+          <figure>
+            <img src="/figures/grouping.png" alt="分组协议影响" />
+            <figcaption>样本随机、动作分组与人员隔离</figcaption>
+          </figure>
+          <figure>
+            <img src="/figures/training.png" alt="训练曲线" />
+            <figcaption>验证阶段的训练过程</figcaption>
+          </figure>
+        </div>
+      </section>
+      <section id="mistakes" class="page">
+        <div class="heading">
+          <div>
+            <h1>错误分析</h1>
+            <p>根据真实标签查看错分，点击样本检查原始骨架轨迹。</p>
+          </div>
+        </div>
+        <div class="toolbar">
+          <label
+            >动作<select id="errorExercise">
+              <option value="1">右臂侧平举</option>
+              <option value="6" selected>深蹲</option>
+              <option value="7">右肩后伸</option>
+            </select></label
+          ><label>模型<select id="errorModel"></select></label
+          ><label class="check"
+            ><input id="errorsOnly" type="checkbox" checked />只看错分</label
+          ><button id="refreshErrors">更新</button>
+        </div>
+        <div class="error-grid">
+          <div class="panel">
+            <h2>测试混淆矩阵</h2>
+            <p class="small">行是真实类别，列是预测类别；点击单元格筛选。</p>
+            <div id="matrix"></div>
+            <div id="errorRates"></div>
+          </div>
+          <div class="panel">
+            <h2 id="errorCount">样本</h2>
+            <div id="errorSamples" class="error-samples"></div>
+          </div>
+        </div>
+        <div class="panel">
+          <div class="panel-title">
+            <h2>骨架回放</h2>
+            <button id="replayToggle">暂停回放</button>
+          </div>
+          <div class="comparison-pair">
+            <div>
+              <div class="pane-heading">参考骨架</div>
+              <canvas id="referenceSkeletonReplay" class="pose-canvas"></canvas>
+            </div>
+            <div>
+              <div class="pane-heading">本次骨架</div>
+              <canvas id="skeletonReplay" class="pose-canvas"></canvas>
+            </div>
+          </div>
+          <p id="skeletonCaption" class="small">
+            选择样本后，左右同步回放参考动作与本次动作。
+          </p>
+        </div>
+      </section>
+      <section id="guide" class="page">
+        <div class="heading">
+          <div>
+            <h1>方法与使用</h1>
+            <p>从摄像头输入到动作完成质量分类。</p>
+          </div>
+        </div>
+        <div class="panel prose">
+          <h2>现场演示</h2>
+          <ol>
+            <li>选择动作和两个分类器，点击“打开摄像头”，允许本地页面使用摄像头。</li>
+            <li>
+              将镜头固定、保持竖直，让要比较的动作部位进入画面；右臂动作按右侧执行。
+            </li>
+            <li>
+              点击“开始录制一次动作”，倒计时后从自然起始姿态完成一次动作，再回到起始姿态。
+            </li>
+            <li>点击“结束并识别”，查看两个模型的判断及动作曲线。</li>
+            <li>
+              改变执行方式后再录一次，对照前后结果；摄像头录制在浏览器内处理，服务器只接收骨架坐标。
+            </li>
+          </ol>
+          <h2>数据与标注</h2>
+          <p id="dataDetails"></p>
+          <p>
+            “符合标注要求 /
+            存在执行偏差”来自原数据的人工标注。具体错误说明是原标注内容；二分类模型本身不输出错误类型，也不提供医疗或运动处方。
+          </p>
+          <h2>姿态与分类</h2>
+          <p>
+            人体定位采用Google MediaPipe Pose
+            Full预训练模型；特征提取、PCA、分类器训练与预测使用项目中的NumPy实现。实时姿态与原数据的模型版本不同，摄像头表现需结合实际测试理解。
+          </p>
+          <h2>动作表示</h2>
+          <p>
+            围绕髋部居中、按躯干长度缩放，仅消除水平朝向，不消除前倾或侧倾。18项关节与几何指标重采样为32点时序，并提取统计与运动特征。标准化和PCA仅在训练人员上拟合。
+          </p>
+          <h2>数据来源与许可</h2>
+          <p>
+            <a
+              href="https://zenodo.org/records/23018128"
+              target="_blank"
+              rel="noreferrer"
+              >REHAB26-ViewAngles，2026</a
+            >，非商业学术研究使用。原始标注及来源信息保留在code/data。姿态运行依赖保存在本地，无需在线加载模型。
+          </p>
+        </div>
+      </section>
+      <div id="notice" role="status"></div>
+    </main>
+    <script type="module" src="/web/app.js"></script>
+  </body>
+</html>

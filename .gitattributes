@@ -1,0 +1,13 @@
+* text=auto eol=lf
+*.py text eol=lf
+*.js text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.pkl binary
+*.npz binary
+*.png binary
+*.jpg binary
+*.wasm binary
+*.task binary

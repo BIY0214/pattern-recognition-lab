@@ -1,0 +1,157 @@
+{
+  "fit_people": [
+    0,
+    1,
+    2
+  ],
+  "validation_people": [
+    3
+  ],
+  "refit_people": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "test_people": [
+    4
+  ],
+  "selection": "validation macro-F1, first tie wins",
+  "seed": 20261126,
+  "components": 32,
+  "sequence": "32x18 for RNN",
+  "dictionary_atoms_per_class": 100,
+  "original_models_preserved": 45,
+  "base_families_added": 11,
+  "variants_added": 3,
+  "methods": {
+    "lvq": "学习向量量化LVQ",
+    "som": "自组织映射分类",
+    "subspace": "最近类子空间",
+    "gmm_classifier": "类条件高斯混合",
+    "student_t": "重尾Student-t判别",
+    "pa": "被动攻击PA-I",
+    "kernel_perceptron": "RBF核感知机",
+    "kernel_fisher": "RBF核Fisher判别",
+    "adaboost": "AdaBoost决策桩",
+    "gradient_boost": "逻辑梯度提升树",
+    "extra_trees": "极端随机树",
+    "src": "稀疏表示分类SRC",
+    "crc": "协同表示分类CRC",
+    "rnn": "简单循环神经网络"
+  },
+  "parameters": {
+    "lvq": [
+      {
+        "prototypes": 3
+      },
+      {
+        "prototypes": 6
+      }
+    ],
+    "som": [
+      {
+        "side": 5
+      },
+      {
+        "side": 7
+      }
+    ],
+    "subspace": [
+      {
+        "rank": 2
+      },
+      {
+        "rank": 6
+      }
+    ],
+    "gmm_classifier": [
+      {
+        "components": 2
+      },
+      {
+        "components": 3
+      }
+    ],
+    "student_t": [
+      {
+        "df": 4
+      },
+      {
+        "df": 8
+      }
+    ],
+    "pa": [
+      {
+        "aggressiveness": 0.01
+      },
+      {
+        "aggressiveness": 0.1
+      }
+    ],
+    "kernel_perceptron": [
+      {
+        "gamma": 0.01
+      },
+      {
+        "gamma": 0.05
+      }
+    ],
+    "kernel_fisher": [
+      {
+        "gamma": 0.01
+      },
+      {
+        "gamma": 0.05
+      }
+    ],
+    "adaboost": [
+      {
+        "estimators": 30
+      },
+      {
+        "estimators": 60
+      }
+    ],
+    "gradient_boost": [
+      {
+        "depth": 1
+      },
+      {
+        "depth": 2
+      }
+    ],
+    "extra_trees": [
+      {
+        "depth": 6
+      },
+      {
+        "depth": 9
+      }
+    ],
+    "src": [
+      {
+        "reg": 0.02
+      },
+      {
+        "reg": 0.08
+      }
+    ],
+    "crc": [
+      {
+        "reg": 0.01
+      },
+      {
+        "reg": 0.1
+      }
+    ],
+    "rnn": [
+      {
+        "hidden": 12
+      },
+      {
+        "hidden": 24
+      }
+    ]
+  }
+}

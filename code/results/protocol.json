@@ -1,0 +1,29 @@
+{
+  "fit_people": [
+    0,
+    1,
+    2
+  ],
+  "validation_people": [
+    3
+  ],
+  "refit_people": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "test_people": [
+    4
+  ],
+  "selection": "validation macro-F1, first configuration wins ties",
+  "early_stopping": "minimum validation cross-entropy; refit fixed selected epochs",
+  "seed": 20261126,
+  "test_group_overlap": 0,
+  "camera_observation_counts": {
+    "fit": 2765,
+    "validation": 904,
+    "refit": 3669,
+    "test": 848
+  }
+}

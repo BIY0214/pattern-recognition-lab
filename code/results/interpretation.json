@@ -1,0 +1,280 @@
+{
+  "selected": {
+    "1": "1_svm",
+    "6": "6_qda",
+    "7": "7_lda"
+  },
+  "coverage": [
+    {
+      "angle": [
+        0,
+        20
+      ],
+      "all": 1665,
+      "retained": 1665,
+      "coverage": 1.0
+    },
+    {
+      "angle": [
+        21,
+        50
+      ],
+      "all": 2117,
+      "retained": 2084,
+      "coverage": 0.9844119036372225
+    },
+    {
+      "angle": [
+        51,
+        90
+      ],
+      "all": 1213,
+      "retained": 768,
+      "coverage": 0.6331409727947238
+    }
+  ],
+  "unique_retained_groups": 1665,
+  "counts_by_person": {
+    "0": 938,
+    "1": 907,
+    "2": 920,
+    "3": 904,
+    "4": 848
+  },
+  "counts_by_exercise": {
+    "1": {
+      "physical": 556,
+      "retained": 1450,
+      "test": 299
+    },
+    "6": {
+      "physical": 554,
+      "retained": 1575,
+      "test": 283
+    },
+    "7": {
+      "physical": 555,
+      "retained": 1492,
+      "test": 266
+    }
+  },
+  "example_groups": [
+    443,
+    448,
+    997,
+    1000,
+    1553,
+    1558
+  ],
+  "loso": [
+    {
+      "exercise": 1,
+      "key": "lda",
+      "mean_accuracy": 0.6116993820010442,
+      "std_accuracy": 0.06200728973391821,
+      "mean_macro_f1": 0.5687974382381139
+    },
+    {
+      "exercise": 1,
+      "key": "svm",
+      "mean_accuracy": 0.653454563257359,
+      "std_accuracy": 0.08313456848611687,
+      "mean_macro_f1": 0.6283020044943425
+    },
+    {
+      "exercise": 1,
+      "key": "mlp",
+      "mean_accuracy": 0.5879659001439259,
+      "std_accuracy": 0.04320922148222719,
+      "mean_macro_f1": 0.5477665020393525
+    },
+    {
+      "exercise": 6,
+      "key": "lda",
+      "mean_accuracy": 0.7311527651934846,
+      "std_accuracy": 0.1716132707488031,
+      "mean_macro_f1": 0.7059159487244356
+    },
+    {
+      "exercise": 6,
+      "key": "svm",
+      "mean_accuracy": 0.7326440277752242,
+      "std_accuracy": 0.16526412883849725,
+      "mean_macro_f1": 0.6999969980177142
+    },
+    {
+      "exercise": 6,
+      "key": "mlp",
+      "mean_accuracy": 0.6821951191856428,
+      "std_accuracy": 0.10225111194241557,
+      "mean_macro_f1": 0.6524981929375774
+    },
+    {
+      "exercise": 7,
+      "key": "lda",
+      "mean_accuracy": 0.7367313041923278,
+      "std_accuracy": 0.07552107223115158,
+      "mean_macro_f1": 0.7204849672061022
+    },
+    {
+      "exercise": 7,
+      "key": "svm",
+      "mean_accuracy": 0.7614185687599491,
+      "std_accuracy": 0.09637355856742792,
+      "mean_macro_f1": 0.7460374114032202
+    },
+    {
+      "exercise": 7,
+      "key": "mlp",
+      "mean_accuracy": 0.7558287700914645,
+      "std_accuracy": 0.0631212845905094,
+      "mean_macro_f1": 0.7473778663646897
+    }
+  ],
+  "error_types": [
+    {
+      "exercise": 1,
+      "model": "svm",
+      "error": "CORRECT",
+      "n": 148,
+      "correct": 128,
+      "accuracy": 0.8648648648648649
+    },
+    {
+      "exercise": 1,
+      "model": "svm",
+      "error": "ERR_ARM_FORWARD",
+      "n": 33,
+      "correct": 11,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "exercise": 1,
+      "model": "svm",
+      "error": "ERR_BENT_ARM",
+      "n": 29,
+      "correct": 21,
+      "accuracy": 0.7241379310344828
+    },
+    {
+      "exercise": 1,
+      "model": "svm",
+      "error": "ERR_ELEVATED_SHOULDER",
+      "n": 30,
+      "correct": 9,
+      "accuracy": 0.3
+    },
+    {
+      "exercise": 1,
+      "model": "svm",
+      "error": "ERR_HEAD_TO_SIDE",
+      "n": 30,
+      "correct": 3,
+      "accuracy": 0.1
+    },
+    {
+      "exercise": 1,
+      "model": "svm",
+      "error": "ERR_LOW_ABDUCTION",
+      "n": 29,
+      "correct": 17,
+      "accuracy": 0.5862068965517241
+    },
+    {
+      "exercise": 6,
+      "model": "qda",
+      "error": "CORRECT",
+      "n": 139,
+      "correct": 128,
+      "accuracy": 0.920863309352518
+    },
+    {
+      "exercise": 6,
+      "model": "qda",
+      "error": "ERR_KNEES_FORWARD",
+      "n": 28,
+      "correct": 25,
+      "accuracy": 0.8928571428571429
+    },
+    {
+      "exercise": 6,
+      "model": "qda",
+      "error": "ERR_KNEES_INSIDE",
+      "n": 30,
+      "correct": 1,
+      "accuracy": 0.03333333333333333
+    },
+    {
+      "exercise": 6,
+      "model": "qda",
+      "error": "ERR_LIFTED_HEELS",
+      "n": 30,
+      "correct": 22,
+      "accuracy": 0.7333333333333333
+    },
+    {
+      "exercise": 6,
+      "model": "qda",
+      "error": "ERR_SHALLOW_SQUAT",
+      "n": 28,
+      "correct": 21,
+      "accuracy": 0.75
+    },
+    {
+      "exercise": 6,
+      "model": "qda",
+      "error": "ERR_TORSO_TO_SIDE",
+      "n": 28,
+      "correct": 2,
+      "accuracy": 0.07142857142857142
+    },
+    {
+      "exercise": 7,
+      "model": "lda",
+      "error": "CORRECT",
+      "n": 133,
+      "correct": 59,
+      "accuracy": 0.44360902255639095
+    },
+    {
+      "exercise": 7,
+      "model": "lda",
+      "error": "ERR_ARM_TO_SIDE",
+      "n": 24,
+      "correct": 23,
+      "accuracy": 0.9583333333333334
+    },
+    {
+      "exercise": 7,
+      "model": "lda",
+      "error": "ERR_BENT_ARM",
+      "n": 25,
+      "correct": 15,
+      "accuracy": 0.6
+    },
+    {
+      "exercise": 7,
+      "model": "lda",
+      "error": "ERR_ELEVATED_SHOULDER",
+      "n": 26,
+      "correct": 19,
+      "accuracy": 0.7307692307692307
+    },
+    {
+      "exercise": 7,
+      "model": "lda",
+      "error": "ERR_TORSO_FORWARD",
+      "n": 25,
+      "correct": 22,
+      "accuracy": 0.88
+    },
+    {
+      "exercise": 7,
+      "model": "lda",
+      "error": "ERR_TORSO_ROTATION",
+      "n": 33,
+      "correct": 33,
+      "accuracy": 1.0
+    }
+  ]
+}
