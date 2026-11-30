@@ -2,7 +2,7 @@
 
 **同样是深蹲，怎样区分不同的执行方式？** 本项目将视频中的人体骨架转换成可比较的几何与时序表示，自行训练分类器，并把参考视频、当前输入、模型判断和错误回放放进同一操作台。
 
-[返回作品集首页](../../README.md) · [基础分类器](code/classifiers.py) · [新增分类器](code/additional_classifiers.py) · [时序网络](code/neural.py)
+[返回作品集首页](../../README.md) · [基础分类器](code/classifiers.py) · [新增分类器](code/additional_classifiers.py) · [时序网络](code/neural.py) · [动作案例与完整分析](#动作案例与完整分析)
 
 <img src="../../assets/demos/action-comparison.gif" width="1120" alt="实际动作系统：参考与本次视频并排回放、叠加骨架，比较QDA与MLP判断">
 
@@ -80,6 +80,157 @@ MediaPipe提供预训练人体姿态；质量分类器由本项目训练。角�
 <img src="code/figures/additional_rnn_training.png" width="1000" alt="新增RNN在验证与重训阶段保存的真实训练曲线">
 
 较复杂的网络没有在所有动作上胜出；例如简单RNN的三个主测试结果均低于对应验证选定基线。重尾假设和核映射也表现出动作差异，因此同时报告人员变化、训练过程和计算代价，而不是用网络名称解释成绩。
+
+## 动作案例与完整分析
+
+[三个动作的阶段对照](#三个动作的阶段对照) · [时序与特征](#时序与特征) · [全部动作的模型比较](#全部动作的模型比较) · [模型分歧与错误类型](#模型分歧与错误类型) · [训练与选择](#训练与选择) · [人员视角与分组](#人员视角与分组) · [参考动作匹配](#参考动作匹配)
+
+### 三个动作的阶段对照
+
+每张图按10%、50%、90%的动作进度排列，上行为参考骨架、下行为所选真实样本。不同样本单独保留，便于观察执行过程。
+
+**右臂侧平举**
+
+<table><tr><th>样本 1151</th><th>样本 1162</th></tr><tr><td width="50%"><img src="code/figures/case_pose_1151.png" width="550" alt="右臂侧平举真实样本1151在三个阶段与参考骨架的对照"></td><td width="50%"><img src="code/figures/case_pose_1162.png" width="550" alt="右臂侧平举真实样本1162在三个阶段与参考骨架的对照"></td></tr></table>
+
+**深蹲**
+
+<table><tr><th>样本 2742</th><th>样本 2748</th></tr><tr><td width="50%"><img src="code/figures/case_pose_2742.png" width="550" alt="深蹲真实样本2742在三个阶段与参考骨架的对照"></td><td width="50%"><img src="code/figures/case_pose_2748.png" width="550" alt="深蹲真实样本2748在三个阶段与参考骨架的对照"></td></tr></table>
+
+**右肩后伸**
+
+<table><tr><th>样本 4251</th><th>样本 4266</th></tr><tr><td width="50%"><img src="code/figures/case_pose_4251.png" width="550" alt="右肩后伸真实样本4251在三个阶段与参考骨架的对照"></td><td width="50%"><img src="code/figures/case_pose_4266.png" width="550" alt="右肩后伸真实样本4266在三个阶段与参考骨架的对照"></td></tr></table>
+
+### 时序与特征
+
+
+**动作轨迹。** 在归一化进度下观察三个动作的代表性特征变化。
+
+<img src="code/figures/trajectories.png" width="1000" alt="**动作轨迹。** 在归一化进度下观察三个动作的代表性特征变化。">
+
+
+**特征组合消融。** 分别比较三个动作对不同输入信息的依赖。
+
+<img src="code/figures/ablation.png" width="1000" alt="**特征组合消融。** 分别比较三个动作对不同输入信息的依赖。">
+
+
+**PCA维数。** 比较不同保留维数与不降维时的验证Macro-F1。
+
+<img src="code/figures/pca.png" width="1000" alt="**PCA维数。** 比较不同保留维数与不降维时的验证Macro-F1。">
+
+### 全部动作的模型比较
+
+
+**右臂侧平举：29个配置。** 将原有与新增分类思想放在该动作的统一测试协议下比较。
+
+<img src="code/figures/additional_comparison_1.png" width="850" alt="**右臂侧平举：29个配置。** 将原有与新增分类思想放在该动作的统一测试协议下比较。">
+
+
+**深蹲：29个配置。** 将原有与新增分类思想放在该动作的统一测试协议下比较。
+
+<img src="code/figures/additional_comparison_6.png" width="850" alt="**深蹲：29个配置。** 将原有与新增分类思想放在该动作的统一测试协议下比较。">
+
+
+**右肩后伸：29个配置。** 将原有与新增分类思想放在该动作的统一测试协议下比较。
+
+<img src="code/figures/additional_comparison_7.png" width="850" alt="**右肩后伸：29个配置。** 将原有与新增分类思想放在该动作的统一测试协议下比较。">
+
+### 模型分歧与错误类型
+
+
+**右臂侧平举：预测分歧。** 同一测试输入上，不同分类器之间的判断差异。
+
+<img src="code/figures/model_disagreement_1.png" width="800" alt="**右臂侧平举：预测分歧。** 同一测试输入上，不同分类器之间的判断差异。">
+
+
+**右臂侧平举：错误类型召回率。** 按执行偏差类型拆分结果，观察总体指标中不易看到的差异。
+
+<img src="code/figures/error_details_1.png" width="900" alt="**右臂侧平举：错误类型召回率。** 按执行偏差类型拆分结果，观察总体指标中不易看到的差异。">
+
+
+**深蹲：预测分歧。** 同一测试输入上，不同分类器之间的判断差异。
+
+<img src="code/figures/model_disagreement_6.png" width="800" alt="**深蹲：预测分歧。** 同一测试输入上，不同分类器之间的判断差异。">
+
+
+**深蹲：错误类型召回率。** 按执行偏差类型拆分结果，观察总体指标中不易看到的差异。
+
+<img src="code/figures/error_details_6.png" width="900" alt="**深蹲：错误类型召回率。** 按执行偏差类型拆分结果，观察总体指标中不易看到的差异。">
+
+
+**右肩后伸：预测分歧。** 同一测试输入上，不同分类器之间的判断差异。
+
+<img src="code/figures/model_disagreement_7.png" width="800" alt="**右肩后伸：预测分歧。** 同一测试输入上，不同分类器之间的判断差异。">
+
+
+**右肩后伸：错误类型召回率。** 按执行偏差类型拆分结果，观察总体指标中不易看到的差异。
+
+<img src="code/figures/error_details_7.png" width="900" alt="**右肩后伸：错误类型召回率。** 按执行偏差类型拆分结果，观察总体指标中不易看到的差异。">
+
+### 训练与选择
+
+
+**MLP与CNN训练/验证过程。** 每个动作分别显示，观察收敛及训练、验证之间的差距。
+
+<img src="code/figures/learning_details.png" width="1000" alt="**MLP与CNN训练/验证过程。** 每个动作分别显示，观察收敛及训练、验证之间的差距。">
+
+
+**RNN训练。** 展示时序网络的实际训练与验证损失。
+
+<img src="code/figures/additional_rnn_training.png" width="1000" alt="**RNN训练。** 展示时序网络的实际训练与验证损失。">
+
+
+**验证参数研究。** 检查近邻数、SVM正则化、QDA协方差收缩与PCA维数。
+
+<img src="code/figures/parameter_details.png" width="1000" alt="**验证参数研究。** 检查近邻数、SVM正则化、QDA协方差收缩与PCA维数。">
+
+
+**拟合成本与表现。** 最终管线拟合时间对照P05测试Macro-F1。
+
+<img src="code/figures/cost_details.png" width="1000" alt="**拟合成本与表现。** 最终管线拟合时间对照P05测试Macro-F1。">
+
+### 人员视角与分组
+
+
+**基础阶段留一人员实验。** 比较各留出人员上的结果。
+
+<img src="code/figures/loso.png" width="1000" alt="**基础阶段留一人员实验。** 比较各留出人员上的结果。">
+
+
+**扩展阶段留一人员实验。** LVQ、Student-t与CRC在不同留出人员上的变化。
+
+<img src="code/figures/additional_loso.png" width="1000" alt="**扩展阶段留一人员实验。** LVQ、Student-t与CRC在不同留出人员上的变化。">
+
+
+**视角对照。** 检查观测方向变化时的分类表现。
+
+<img src="code/figures/viewpoint.png" width="1000" alt="**视角对照。** 检查观测方向变化时的分类表现。">
+
+
+**数据覆盖。** 展示观察角度与稳定关键点保留情况的关系。
+
+<img src="code/figures/coverage.png" width="1000" alt="**数据覆盖。** 展示观察角度与稳定关键点保留情况的关系。">
+
+
+**分组协议对照。** 比较按人员、机位及相关分组条件评价时的变化。
+
+<img src="code/figures/grouping.png" width="1000" alt="**分组协议对照。** 比较按人员、机位及相关分组条件评价时的变化。">
+
+
+**无监督聚类。** 用ARI评价聚类与真实类别的对应关系。
+
+<img src="code/figures/clustering.png" width="1000" alt="**无监督聚类。** 用ARI评价聚类与真实类别的对应关系。">
+
+### 参考动作匹配
+
+动作选择中的“＋ 添加更多动作…”用于载入自定义参考视频；跟练输入与参考序列按共同可见关节比较。监督分类与参考匹配是两个独立功能：前者预测已训练类别，后者比较动作几何及时序。
+
+
+**参考匹配的受控验证。** 对同一轨迹施加0.8秒时钟延迟、20°角度偏移及双肘局部输入，检查时间对齐和角度匹配行为；柱状值为匹配分，不是人体识别准确率或个人跟练成绩。
+
+<img src="code/figures/matching_checks.png" width="1000" alt="**参考匹配的受控验证。** 对同一轨迹施加0.8秒时钟延迟、20°角度偏移及双肘局部输入，检查时间对齐和角度匹配行为；柱状值为匹配分，不是人体识别准确率或个人跟练成绩。">
+
+[跟练与匹配实现](code/follow.py) · [补充研究与误判分析](code/additional_studies.py) · [原始实验结果](code/results)
 
 ## 安装与运行
 

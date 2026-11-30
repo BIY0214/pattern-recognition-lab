@@ -26,6 +26,70 @@ Two interactive pattern-recognition projects, with explicit classifier implement
 
 [查看系统与研究结果 →](projects/action-quality/README.md) · [分类器实现](projects/action-quality/code/classifiers.py) · [时序网络](projects/action-quality/code/neural.py)
 
+## 继续探索两套完整成果
+
+| 项目 | 已保存成果 | 完整展示入口 |
+|---|---|---|
+| 手写数字识别 | 35种基础方法、65个界面模型；分类器内部、批量预测、训练、参数、规模、稳定性与错误分析 | [功能与研究图集](projects/digit-recognition/README.md#功能与研究图集) |
+| 动作质量识别 | 25类基础方法、29种配置、87个模型；三个动作案例、人员/视角、误判类型、网络训练与参考匹配 | [动作案例与完整分析](projects/action-quality/README.md#动作案例与完整分析) |
+
+### 从图片上传到模型内部
+
+
+**实际图片上传识别。** 输入图像、规范化结果与模型输出在同一页面呈现。
+
+<img src="projects/digit-recognition/code/figures/expansion_20261022/operation_upload.jpg" width="1000" alt="**实际图片上传识别。** 输入图像、规范化结果与模型输出在同一页面呈现。">
+
+
+**决策树如何得到一个判断。** 展示真实图像经过的分裂节点、特征阈值与叶节点分布。
+
+<img src="projects/digit-recognition/code/figures/cart_actual_path.png" width="1000" alt="**决策树如何得到一个判断。** 展示真实图像经过的分裂节点、特征阈值与叶节点分布。">
+
+
+**随机森林如何汇总。** 逐棵树的输出与最终投票分布。
+
+<img src="projects/digit-recognition/code/figures/forest_aggregation.png" width="1000" alt="**随机森林如何汇总。** 逐棵树的输出与最终投票分布。">
+
+### 三种动作的实际阶段对照
+
+上排参考、下排为对应真实样本，按10%、50%、90%的动作进度排列。
+
+
+**右臂侧平举 · 样本1162**
+
+<img src="projects/action-quality/code/figures/case_pose_1162.png" width="1000" alt="**右臂侧平举 · 样本1162**">
+
+
+**深蹲 · 样本2748**
+
+<img src="projects/action-quality/code/figures/case_pose_2748.png" width="1000" alt="**深蹲 · 样本2748**">
+
+
+**右肩后伸 · 样本4266**
+
+<img src="projects/action-quality/code/figures/case_pose_4266.png" width="1000" alt="**右肩后伸 · 样本4266**">
+
+### 训练数据、随机划分与泛化
+
+
+**不只比较算法，还改变训练规模。** 课程数据与MNIST分别记录，观察不同方法的数据利用情况。
+
+<img src="projects/digit-recognition/code/figures/expansion_20261022/expanded_learning.png" width="1000" alt="**不只比较算法，还改变训练规模。** 课程数据与MNIST分别记录，观察不同方法的数据利用情况。">
+
+
+**不只保留一次运行。** 通过重复划分的各次成绩、均值与波动展示稳定性。
+
+<img src="projects/digit-recognition/code/figures/stability.png" width="1000" alt="**不只保留一次运行。** 通过重复划分的各次成绩、均值与波动展示稳定性。">
+
+### 多模型在哪里意见不同
+
+
+**深蹲模型分歧矩阵。** 在同一批测试输入上比较不同分类器的预测差异。
+
+<img src="projects/action-quality/code/figures/model_disagreement_6.png" width="850" alt="**深蹲模型分歧矩阵。** 在同一批测试输入上比较不同分类器的预测差异。">
+
+完整图集还包括GMM分量数、EM似然、MLP/CNN/RNN训练、逐类混淆、错误类型召回、计算代价与DTW受控验证。
+
 ## 实现与代码
 
 | 关注点 | 实际实现 | 从这里开始 |

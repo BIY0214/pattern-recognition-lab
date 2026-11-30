@@ -2,7 +2,7 @@
 
 **图像表示、分类算法与交互推理的一条完整实现链。** 从手写画布或图片输入出发，经过归一化、HOG与PCA，再由自行实现的分类器输出结果，并可以回到原始测试样本分析错误。
 
-[返回作品集首页](../../README.md) · [核心算法](code/algorithms.py) · [扩展算法](code/algorithms_extended.py) · [实验记录](code/results)
+[返回作品集首页](../../README.md) · [核心算法](code/algorithms.py) · [扩展算法](code/algorithms_extended.py) · [实验记录](code/results) · [功能与研究图集](#功能与研究图集)
 
 ## 可以实际做什么
 
@@ -75,6 +75,161 @@ HOG、PCA、SMO、树的递归划分和网络梯度都能在源文件中逐步�
 <img src="code/figures/expansion_20261022/robustness.png" width="1000" alt="平移、旋转与噪声条件下的真实鲁棒性实验">
 
 特征消融比较不同表示和PCA维数；参数研究记录验证集选择；训练规模分析还追踪纠正了哪些错误、新增了哪些错误。相关入口为[expanded_analysis.py](code/expanded_analysis.py)、[保存的特征消融](code/results/expansion_20261022/feature_ablations.json)和[逐样本配对计数](code/results/mnist_paired_scale.json)。
+
+## 功能与研究图集
+
+[上传与界面](#上传与界面) · [表示与降维](#表示与降维) · [分类器内部](#分类器内部) · [训练与参数](#训练与参数) · [规模与稳定性](#规模与稳定性) · [分类与错误](#分类与错误)
+
+### 上传与界面
+
+
+**图片上传。** 载入实际数字图像后，查看规范化输入、MLP输出与类别得分。
+
+<img src="code/figures/expansion_20261022/operation_upload.jpg" width="1000" alt="**图片上传。** 载入实际数字图像后，查看规范化输入、MLP输出与类别得分。">
+
+
+**实验分析页面。** 在同一系统中读取已完成的扩展算法实验，查看配置、数据来源与结果。
+
+<img src="code/figures/expansion_20261022/demo_expansion.png" width="1000" alt="**实验分析页面。** 在同一系统中读取已完成的扩展算法实验，查看配置、数据来源与结果。">
+
+### 表示与降维
+
+
+**HOG计算过程。** 从图像梯度、局部方向直方图到最终特征向量。
+
+<img src="code/figures/feature_pipeline.png" width="1000" alt="**HOG计算过程。** 从图像梯度、局部方向直方图到最终特征向量。">
+
+
+**PCA表示。** 二维投影观察类间分布，累计解释方差展示降维保留的信息。
+
+<img src="code/figures/pca_representation.png" width="1000" alt="**PCA表示。** 二维投影观察类间分布，累计解释方差展示降维保留的信息。">
+
+
+**特征消融。** 在对应验证协议中比较像素、HOG和PCA维数，分析表示与分类方法的配合。
+
+<img src="code/figures/expansion_20261022/feature_ablation.png" width="1000" alt="**特征消融。** 在对应验证协议中比较像素、HOG和PCA维数，分析表示与分类方法的配合。">
+
+### 分类器内部
+
+
+**CART实际判别路径。** 将测试图像、真实/预测类别、逐节点特征阈值和叶节点分布联系起来。
+
+<img src="code/figures/cart_actual_path.png" width="1000" alt="**CART实际判别路径。** 将测试图像、真实/预测类别、逐节点特征阈值和叶节点分布联系起来。">
+
+
+**随机森林逐树投票。** 同一输入经过多棵树的类别输出，汇总为集成投票结果。
+
+<img src="code/figures/forest_aggregation.png" width="1000" alt="**随机森林逐树投票。** 同一输入经过多棵树的类别输出，汇总为集成投票结果。">
+
+
+**不同几何假设。** 用教学示意比较类均值、多个原型、LVQ与仿射子空间的分类思想。
+
+<img src="code/figures/expansion_20261022/prototype_geometry.png" width="1000" alt="**不同几何假设。** 用教学示意比较类均值、多个原型、LVQ与仿射子空间的分类思想。">
+
+
+**近邻投票。** 展示邻域、距离与类别决策的关系。
+
+<img src="code/figures/knn_vote.png" width="1000" alt="**近邻投票。** 展示邻域、距离与类别决策的关系。">
+
+
+**贝叶斯判别。** 用概率分布与决策区域解释生成模型如何得到分类边界。
+
+<img src="code/figures/bayes_decision.png" width="1000" alt="**贝叶斯判别。** 用概率分布与决策区域解释生成模型如何得到分类边界。">
+
+
+**Fisher投影。** 将类间分离与类内离散联系到判别方向。
+
+<img src="code/figures/fisher_projection.png" width="1000" alt="**Fisher投影。** 将类间分离与类内离散联系到判别方向。">
+
+
+**SVM间隔。** 展示判别超平面、支持向量和间隔约束。
+
+<img src="code/figures/svm_margin.png" width="1000" alt="**SVM间隔。** 展示判别超平面、支持向量和间隔约束。">
+
+
+**MLP网络。** 展示前向传播与反向传播的对应关系。
+
+<img src="code/figures/mlp_network.png" width="1000" alt="**MLP网络。** 展示前向传播与反向传播的对应关系。">
+
+[基础算法源码](code/algorithms.py) · [扩展算法源码](code/algorithms_extended.py)
+
+### 训练与参数
+
+
+**基础模型训练。** Softmax、MLP训练损失，感知机更新次数，以及两种训练规模下MNIST MLP的损失记录。
+
+<img src="code/figures/training_history.png" width="1000" alt="**基础模型训练。** Softmax、MLP训练损失，感知机更新次数，以及两种训练规模下MNIST MLP的损失记录。">
+
+
+**不同优化机制。** OVR逻辑回归、梯度提升、SAMME与GMM的真实训练记录；各子图纵轴分别对应各自目标。
+
+<img src="code/figures/expansion_20261022/training_histories.png" width="1000" alt="**不同优化机制。** OVR逻辑回归、梯度提升、SAMME与GMM的真实训练记录；各子图纵轴分别对应各自目标。">
+
+
+**GMM分量数。** 固定训练/验证划分比较类条件混合分量数量，展示实际验证结果。
+
+<img src="code/figures/expansion_20261022/case_gmm_parameters.png" width="1000" alt="**GMM分量数。** 固定训练/验证划分比较类条件混合分量数量，展示实际验证结果。">
+
+
+**分类器参数。** kNN、二次判别、Parzen和岭分类的验证结果随参数变化。
+
+<img src="code/figures/parameters.png" width="1000" alt="**分类器参数。** kNN、二次判别、Parzen和岭分类的验证结果随参数变化。">
+
+
+**MLP专项训练记录。** 查看保存模型中的迭代信息。
+
+<img src="code/figures/expansion_20261022/case_mlp_training.png" width="1000" alt="**MLP专项训练记录。** 查看保存模型中的迭代信息。">
+
+### 规模与稳定性
+
+
+**基础方法学习曲线。** 改变每类训练图像数量，比较对应测试表现。
+
+<img src="code/figures/learning_curve.png" width="1000" alt="**基础方法学习曲线。** 改变每类训练图像数量，比较对应测试表现。">
+
+
+**扩展方法学习曲线。** 在课程数据与MNIST中分别记录训练规模变化。
+
+<img src="code/figures/expansion_20261022/expanded_learning.png" width="1000" alt="**扩展方法学习曲线。** 在课程数据与MNIST中分别记录训练规模变化。">
+
+
+**重复划分稳定性。** 同时查看各次运行结果、均值和波动，区分一次测试与稳定表现。
+
+<img src="code/figures/stability.png" width="1000" alt="**重复划分稳定性。** 同时查看各次运行结果、均值和波动，区分一次测试与稳定表现。">
+
+
+**扰动条件。** 观察位置、角度、噪声与形态变化对不同方法的影响。
+
+<img src="code/figures/expansion_20261022/robustness.png" width="1000" alt="**扰动条件。** 观察位置、角度、噪声与形态变化对不同方法的影响。">
+
+### 分类与错误
+
+
+**批量预测。** 逐张展示真实输入和分类输出。
+
+<img src="code/figures/expansion_20261022/prediction_results.png" width="850" alt="**批量预测。** 逐张展示真实输入和分类输出。">
+
+
+**MNIST混淆矩阵。** 将总正确率分解到真实类别与预测类别。
+
+<img src="code/figures/confusion_mnist_mlp.png" width="850" alt="**MNIST混淆矩阵。** 将总正确率分解到真实类别与预测类别。">
+
+
+**GMM类别混淆。** 检查类条件密度模型在哪些类别之间混淆。
+
+<img src="code/figures/expansion_20261022/case_gmm_confusion.png" width="850" alt="**GMM类别混淆。** 检查类条件密度模型在哪些类别之间混淆。">
+
+
+**扩展方法的混淆对照。** 同时观察多个方法的逐类错误结构。
+
+<img src="code/figures/expansion_20261022/expanded_confusions.png" width="850" alt="**扩展方法的混淆对照。** 同时观察多个方法的逐类错误结构。">
+
+
+**训练规模前后的配对变化。** 对同一测试图像区分保持正确、纠正错误和新增错误。
+
+<img src="code/figures/mnist_paired_errors.png" width="850" alt="**训练规模前后的配对变化。** 对同一测试图像区分保持正确、纠正错误和新增错误。">
+
+[实验分析实现](code/expanded_analysis.py) · [固定实验与预测记录](code/results)
 
 ## 安装与运行
 
