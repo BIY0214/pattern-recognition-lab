@@ -108,7 +108,7 @@ Two interactive pattern-recognition projects, with explicit classifier implement
 |---|---|---|
 | 增加训练数据能改善多少？ | 同一MLP配置在MNIST上从6,000张训练的 **97.20%** 提升至60,000张训练的 **98.05%**；均测试官方10,000张 | [训练规模与配对错误](projects/digit-recognition/code/results/mnist_paired_scale.json) |
 | 提升是否对每张图都成立？ | 扩大训练集纠正133个旧错误，同时引入48个新错误，净增85个正确预测 | [逐样本结果图](projects/digit-recognition/code/figures/mnist_paired_errors.png) |
-| 换一批书写风格会怎样？ | 课程数据训练的MLP迁移到MNIST为 **74.32%**，说明本来源高准确率不等于跨来源泛化 | [跨来源实验](projects/digit-recognition/README.md#数据分布与失败结果) |
+| 换一批书写风格会怎样？ | 课程数据训练的MLP迁移到MNIST为 **74.32%**，说明本来源高准确率不等于跨来源泛化 | [跨来源实验](projects/digit-recognition/README.md#数据分布与相似样本) |
 | 换一个人做动作会怎样？ | P05未见人员测试中，验证选定的深蹲QDA为 **70.32%**（283个视角观测）；不同动作、人员和方法差异明显 | [主实验与留一人员研究](projects/action-quality/README.md#数据与评价设计) |
 
 ## 更多成果展示
