@@ -4,9 +4,11 @@
 
 [返回作品集首页](../../README.md) · [基础分类器](code/classifiers.py) · [新增分类器](code/additional_classifiers.py) · [时序网络](code/neural.py)
 
-<img src="../../assets/motion-replay.gif" width="1000" alt="真实参考深蹲与偏差深蹲的同步骨架动画">
+<img src="../../assets/demos/action-comparison.gif" width="1120" alt="实际动作系统：参考与本次视频并排回放、叠加骨架，比较QDA与MLP判断">
 
-*P05测试人员、机位1的两个真实片段，按归一化动作进度回放。左侧标注符合，右侧标注偏差。*
+*实际研究片段在系统中播放；左右为参考与当前输入，右侧为两个保存模型的真实输出。此处为数据集示例回放。*
+
+[查看真实测试片段的纯骨架动态对照](../../assets/motion-replay.gif)
 
 ## 一次实际操作
 

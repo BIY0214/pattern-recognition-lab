@@ -14,9 +14,9 @@
 | 点击混淆矩阵单元格 | 筛选该真实类别与预测类别对应的样本，重新送入模型 |
 | 浏览实验分析 | 参数、训练历史、特征消融、鲁棒性、训练规模及扩展算法的真实记录 |
 
-<img src="code/figures/expansion_20261022/operation_handwriting.jpg" width="1000" alt="真实手写画布输入与MLP输出">
+<img src="../../assets/demos/digit-interaction.gif" width="1120" alt="实际操作：画布写7，MLP预测7，并显示规范化输入与邻近训练样本">
 
-*实际手写输入界面。类别得分用于展示模型的排序，不等同于经过校准的正确概率。*
+*实际操作演示：逐笔输入 → 图像规范化 → 模型预测与得分。使用标准MNIST全量MLP；界面得分表示模型排序，不等同于校准后的正确概率。*
 
 <img src="code/figures/expansion_20261022/operation_compare.jpg" width="1000" alt="同一真实标签3输入在MLP和RBF网络之间产生不同预测">
 
