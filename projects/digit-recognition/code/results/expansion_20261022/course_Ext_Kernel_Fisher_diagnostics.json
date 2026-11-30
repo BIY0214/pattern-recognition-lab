@@ -1,0 +1,227 @@
+[
+  {
+    "a": 0,
+    "b": 1,
+    "normal_equation_residual": 2.596889734522116e-15
+  },
+  {
+    "a": 0,
+    "b": 2,
+    "normal_equation_residual": 1.692862592547962e-15
+  },
+  {
+    "a": 0,
+    "b": 3,
+    "normal_equation_residual": 1.4911358492086037e-15
+  },
+  {
+    "a": 0,
+    "b": 4,
+    "normal_equation_residual": 1.381380247759057e-15
+  },
+  {
+    "a": 0,
+    "b": 5,
+    "normal_equation_residual": 1.7777792852286427e-15
+  },
+  {
+    "a": 0,
+    "b": 6,
+    "normal_equation_residual": 1.0374052500944784e-15
+  },
+  {
+    "a": 0,
+    "b": 7,
+    "normal_equation_residual": 1.7226354397584687e-15
+  },
+  {
+    "a": 0,
+    "b": 8,
+    "normal_equation_residual": 1.1801832636420706e-15
+  },
+  {
+    "a": 0,
+    "b": 9,
+    "normal_equation_residual": 1.3947004136484323e-15
+  },
+  {
+    "a": 1,
+    "b": 2,
+    "normal_equation_residual": 1.840259550772802e-15
+  },
+  {
+    "a": 1,
+    "b": 3,
+    "normal_equation_residual": 1.7136679897814678e-15
+  },
+  {
+    "a": 1,
+    "b": 4,
+    "normal_equation_residual": 1.4220500840710913e-15
+  },
+  {
+    "a": 1,
+    "b": 5,
+    "normal_equation_residual": 1.4990580572849828e-15
+  },
+  {
+    "a": 1,
+    "b": 6,
+    "normal_equation_residual": 2.4322184147768953e-15
+  },
+  {
+    "a": 1,
+    "b": 7,
+    "normal_equation_residual": 3.974284421113894e-15
+  },
+  {
+    "a": 1,
+    "b": 8,
+    "normal_equation_residual": 1.5242840565028428e-15
+  },
+  {
+    "a": 1,
+    "b": 9,
+    "normal_equation_residual": 3.0949644862912975e-15
+  },
+  {
+    "a": 2,
+    "b": 3,
+    "normal_equation_residual": 9.912665926108717e-16
+  },
+  {
+    "a": 2,
+    "b": 4,
+    "normal_equation_residual": 1.0171575915878636e-15
+  },
+  {
+    "a": 2,
+    "b": 5,
+    "normal_equation_residual": 1.9782541917041054e-15
+  },
+  {
+    "a": 2,
+    "b": 6,
+    "normal_equation_residual": 1.1683745737483645e-15
+  },
+  {
+    "a": 2,
+    "b": 7,
+    "normal_equation_residual": 1.9661451076596713e-15
+  },
+  {
+    "a": 2,
+    "b": 8,
+    "normal_equation_residual": 9.1761460956444e-16
+  },
+  {
+    "a": 2,
+    "b": 9,
+    "normal_equation_residual": 1.463695484086892e-15
+  },
+  {
+    "a": 3,
+    "b": 4,
+    "normal_equation_residual": 1.0529757209849293e-15
+  },
+  {
+    "a": 3,
+    "b": 5,
+    "normal_equation_residual": 1.341918215839574e-15
+  },
+  {
+    "a": 3,
+    "b": 6,
+    "normal_equation_residual": 1.3224009942160549e-15
+  },
+  {
+    "a": 3,
+    "b": 7,
+    "normal_equation_residual": 1.3982861222017195e-15
+  },
+  {
+    "a": 3,
+    "b": 8,
+    "normal_equation_residual": 1.014503308166385e-15
+  },
+  {
+    "a": 3,
+    "b": 9,
+    "normal_equation_residual": 9.857137804369788e-16
+  },
+  {
+    "a": 4,
+    "b": 5,
+    "normal_equation_residual": 1.1775693440128313e-15
+  },
+  {
+    "a": 4,
+    "b": 6,
+    "normal_equation_residual": 1.1521071641438929e-15
+  },
+  {
+    "a": 4,
+    "b": 7,
+    "normal_equation_residual": 1.3690562522692989e-15
+  },
+  {
+    "a": 4,
+    "b": 8,
+    "normal_equation_residual": 1.1821399103521455e-15
+  },
+  {
+    "a": 4,
+    "b": 9,
+    "normal_equation_residual": 8.956281716411581e-16
+  },
+  {
+    "a": 5,
+    "b": 6,
+    "normal_equation_residual": 1.030192085446563e-15
+  },
+  {
+    "a": 5,
+    "b": 7,
+    "normal_equation_residual": 1.7336128974532583e-15
+  },
+  {
+    "a": 5,
+    "b": 8,
+    "normal_equation_residual": 1.0142185086544333e-15
+  },
+  {
+    "a": 5,
+    "b": 9,
+    "normal_equation_residual": 1.4087321828315053e-15
+  },
+  {
+    "a": 6,
+    "b": 7,
+    "normal_equation_residual": 1.841096603147574e-15
+  },
+  {
+    "a": 6,
+    "b": 8,
+    "normal_equation_residual": 1.0749688212373145e-15
+  },
+  {
+    "a": 6,
+    "b": 9,
+    "normal_equation_residual": 1.4807020796535775e-15
+  },
+  {
+    "a": 7,
+    "b": 8,
+    "normal_equation_residual": 1.744852445362456e-15
+  },
+  {
+    "a": 7,
+    "b": 9,
+    "normal_equation_residual": 1.483495920941913e-15
+  },
+  {
+    "a": 8,
+    "b": 9,
+    "normal_equation_residual": 1.3532088497801748e-15
+  }
+]

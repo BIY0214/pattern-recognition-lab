@@ -1,0 +1,50 @@
+{
+  "nearest_cosine_quantiles": [
+    0.4887034480245219,
+    0.8367704805218598,
+    0.8932766219104351,
+    0.947967622759195,
+    0.9999993012399551
+  ],
+  "nearest_same_label_fraction": 0.9952380952380953,
+  "sensitivity": [
+    {
+      "threshold": 0.97,
+      "edges": 1305,
+      "components": 1086,
+      "max_component": 47,
+      "non_singleton_components": 26,
+      "test_with_similar_train": 40,
+      "mixed_label_components": 0
+    },
+    {
+      "threshold": 0.99,
+      "edges": 796,
+      "components": 1157,
+      "max_component": 38,
+      "non_singleton_components": 18,
+      "test_with_similar_train": 23,
+      "mixed_label_components": 0
+    },
+    {
+      "threshold": 0.995,
+      "edges": 470,
+      "components": 1187,
+      "max_component": 34,
+      "non_singleton_components": 6,
+      "test_with_similar_train": 13,
+      "mixed_label_components": 0
+    },
+    {
+      "threshold": 0.999,
+      "edges": 103,
+      "components": 1239,
+      "max_component": 17,
+      "non_singleton_components": 4,
+      "test_with_similar_train": 4,
+      "mixed_label_components": 0
+    }
+  ],
+  "interpretation": "geometric components only; no writer identity exists in supplied metadata; chain connectivity can over-group",
+  "status": "exploratory audit added after high initial validation accuracies"
+}

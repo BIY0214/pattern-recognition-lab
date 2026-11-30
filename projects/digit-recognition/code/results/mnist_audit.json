@@ -1,0 +1,13 @@
+{
+  "training_partition": 60000,
+  "official_test_partition": 10000,
+  "fit_train": 5000,
+  "validation": 1000,
+  "refit_train": 6000,
+  "excluded_duplicate_candidates": [],
+  "train_test_hash_overlap": 0,
+  "seen_sample_hashes": 6000,
+  "official_test_unique_hashes": 10000,
+  "sample_method": "seeded per-class 600 accepted; first 500 train, next 100 validation; remove exact sample duplicates and test matches",
+  "teacher_samples_in_MNIST_training": 0
+}

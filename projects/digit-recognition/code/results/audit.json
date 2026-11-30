@@ -1,0 +1,29 @@
+{
+  "total_files": 1410,
+  "labelled_files": 1260,
+  "unique_labelled": 1260,
+  "unlabelled_files": 150,
+  "unlabelled_matches": 150,
+  "unique_all": 1260,
+  "duplicate_groups": 150,
+  "label_conflicts": [],
+  "class_counts": {
+    "0": 126,
+    "1": 126,
+    "2": 126,
+    "3": 126,
+    "4": 126,
+    "5": 126,
+    "6": 126,
+    "7": 126,
+    "8": 126,
+    "9": 126
+  },
+  "shapes": {
+    "(250, 250)": 1409,
+    "(250, 249)": 1
+  },
+  "data_source": "teacher BMP directories; provenance as standard MNIST is not established",
+  "manifest_sha256": "e8050108f3c02b4944d78254f3a850f6debdadde5e208f7a4c7cc8e0218d13c0",
+  "canonical_unique": 1260
+}

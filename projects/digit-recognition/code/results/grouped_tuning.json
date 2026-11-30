@@ -1,0 +1,458 @@
+[
+  {
+    "threshold": 0.97,
+    "name": "Weighted_kNN",
+    "candidate": 0,
+    "params": {
+      "k": 3,
+      "weighted": true
+    },
+    "seed": 20261014,
+    "validation_accuracy": 0.9959677419354839,
+    "validation_macro_f1": 0.9959983993597439,
+    "fit_seconds": 0.0001720000000204891
+  },
+  {
+    "threshold": 0.97,
+    "name": "Weighted_kNN",
+    "candidate": 1,
+    "params": {
+      "k": 5,
+      "weighted": true
+    },
+    "seed": 20261014,
+    "validation_accuracy": 0.9959677419354839,
+    "validation_macro_f1": 0.9959983993597439,
+    "fit_seconds": 0.00015280000025086338
+  },
+  {
+    "threshold": 0.97,
+    "name": "Weighted_kNN",
+    "candidate": 2,
+    "params": {
+      "k": 7,
+      "weighted": true
+    },
+    "seed": 20261014,
+    "validation_accuracy": 0.9959677419354839,
+    "validation_macro_f1": 0.9959983993597439,
+    "fit_seconds": 0.0001637000000300759
+  },
+  {
+    "threshold": 0.97,
+    "name": "Weighted_kNN",
+    "candidate": 3,
+    "params": {
+      "k": 11,
+      "weighted": true
+    },
+    "seed": 20261014,
+    "validation_accuracy": 0.9959677419354839,
+    "validation_macro_f1": 0.9959983993597439,
+    "fit_seconds": 0.00010000000020227162
+  },
+  {
+    "threshold": 0.97,
+    "name": "Gaussian_LDA",
+    "candidate": 0,
+    "params": {
+      "shrink": 0.01
+    },
+    "seed": 20261014,
+    "validation_accuracy": 0.9879032258064516,
+    "validation_macro_f1": 0.9875329768270944,
+    "fit_seconds": 0.0018737999998847954
+  },
+  {
+    "threshold": 0.97,
+    "name": "Gaussian_LDA",
+    "candidate": 1,
+    "params": {
+      "shrink": 0.1
+    },
+    "seed": 20261014,
+    "validation_accuracy": 0.9879032258064516,
+    "validation_macro_f1": 0.9875329768270944,
+    "fit_seconds": 0.003817100000105711
+  },
+  {
+    "threshold": 0.97,
+    "name": "Gaussian_LDA",
+    "candidate": 2,
+    "params": {
+      "shrink": 0.3
+    },
+    "seed": 20261014,
+    "validation_accuracy": 0.9919354838709677,
+    "validation_macro_f1": 0.9918153928237962,
+    "fit_seconds": 0.0018110999999407795
+  },
+  {
+    "threshold": 0.97,
+    "name": "RBF_SVM_SMO",
+    "candidate": 0,
+    "params": {
+      "C": 1.0,
+      "gamma": 0.25,
+      "seed": 20261014
+    },
+    "seed": 20261014,
+    "validation_accuracy": 0.9919354838709677,
+    "validation_macro_f1": 0.9918153928237962,
+    "fit_seconds": 0.8910553999999138
+  },
+  {
+    "threshold": 0.97,
+    "name": "RBF_SVM_SMO",
+    "candidate": 1,
+    "params": {
+      "C": 1.0,
+      "gamma": 0.5,
+      "seed": 20261014
+    },
+    "seed": 20261014,
+    "validation_accuracy": 0.9919354838709677,
+    "validation_macro_f1": 0.9918153928237962,
+    "fit_seconds": 1.1192189000003054
+  },
+  {
+    "threshold": 0.97,
+    "name": "RBF_SVM_SMO",
+    "candidate": 2,
+    "params": {
+      "C": 1.0,
+      "gamma": 1.0,
+      "seed": 20261014
+    },
+    "seed": 20261014,
+    "validation_accuracy": 0.9838709677419355,
+    "validation_macro_f1": 0.9835313761868385,
+    "fit_seconds": 1.50547030000007
+  },
+  {
+    "threshold": 0.97,
+    "name": "RBF_SVM_SMO",
+    "candidate": 3,
+    "params": {
+      "C": 5.0,
+      "gamma": 0.25,
+      "seed": 20261014
+    },
+    "seed": 20261014,
+    "validation_accuracy": 0.9879032258064516,
+    "validation_macro_f1": 0.9878153928237964,
+    "fit_seconds": 1.0335434999997233
+  },
+  {
+    "threshold": 0.97,
+    "name": "RBF_SVM_SMO",
+    "candidate": 4,
+    "params": {
+      "C": 5.0,
+      "gamma": 0.5,
+      "seed": 20261014
+    },
+    "seed": 20261014,
+    "validation_accuracy": 0.9879032258064516,
+    "validation_macro_f1": 0.9878153928237964,
+    "fit_seconds": 1.231540600000244
+  },
+  {
+    "threshold": 0.97,
+    "name": "RBF_SVM_SMO",
+    "candidate": 5,
+    "params": {
+      "C": 5.0,
+      "gamma": 1.0,
+      "seed": 20261014
+    },
+    "seed": 20261014,
+    "validation_accuracy": 0.9838709677419355,
+    "validation_macro_f1": 0.9835313761868385,
+    "fit_seconds": 1.5650181000000885
+  },
+  {
+    "threshold": 0.97,
+    "name": "MLP",
+    "candidate": 0,
+    "params": {
+      "hidden": 48,
+      "reg": 0.0001,
+      "seed": 20261014
+    },
+    "seed": 20261014,
+    "validation_accuracy": 0.9879032258064516,
+    "validation_macro_f1": 0.9878908076050932,
+    "fit_seconds": 0.3315437999999631
+  },
+  {
+    "threshold": 0.97,
+    "name": "MLP",
+    "candidate": 1,
+    "params": {
+      "hidden": 48,
+      "reg": 0.001,
+      "seed": 20261014
+    },
+    "seed": 20261014,
+    "validation_accuracy": 0.9959677419354839,
+    "validation_macro_f1": 0.9959983993597439,
+    "fit_seconds": 0.33392430000003515
+  },
+  {
+    "threshold": 0.97,
+    "name": "MLP",
+    "candidate": 2,
+    "params": {
+      "hidden": 96,
+      "reg": 0.0001,
+      "seed": 20261014
+    },
+    "seed": 20261014,
+    "validation_accuracy": 1.0,
+    "validation_macro_f1": 1.0,
+    "fit_seconds": 0.5227598999999827
+  },
+  {
+    "threshold": 0.97,
+    "name": "MLP",
+    "candidate": 3,
+    "params": {
+      "hidden": 96,
+      "reg": 0.001,
+      "seed": 20261014
+    },
+    "seed": 20261014,
+    "validation_accuracy": 0.9959677419354839,
+    "validation_macro_f1": 0.9959983993597439,
+    "fit_seconds": 0.4685263000001214
+  },
+  {
+    "threshold": 0.99,
+    "name": "Weighted_kNN",
+    "candidate": 0,
+    "params": {
+      "k": 3,
+      "weighted": true
+    },
+    "seed": 20261014,
+    "validation_accuracy": 1.0,
+    "validation_macro_f1": 1.0,
+    "fit_seconds": 0.0002555999999458436
+  },
+  {
+    "threshold": 0.99,
+    "name": "Weighted_kNN",
+    "candidate": 1,
+    "params": {
+      "k": 5,
+      "weighted": true
+    },
+    "seed": 20261014,
+    "validation_accuracy": 0.996,
+    "validation_macro_f1": 0.9959983993597439,
+    "fit_seconds": 0.0002577000000201224
+  },
+  {
+    "threshold": 0.99,
+    "name": "Weighted_kNN",
+    "candidate": 2,
+    "params": {
+      "k": 7,
+      "weighted": true
+    },
+    "seed": 20261014,
+    "validation_accuracy": 0.996,
+    "validation_macro_f1": 0.9959983993597439,
+    "fit_seconds": 0.00014259999989008065
+  },
+  {
+    "threshold": 0.99,
+    "name": "Weighted_kNN",
+    "candidate": 3,
+    "params": {
+      "k": 11,
+      "weighted": true
+    },
+    "seed": 20261014,
+    "validation_accuracy": 0.992,
+    "validation_macro_f1": 0.9919967987194876,
+    "fit_seconds": 0.00016310000000885339
+  },
+  {
+    "threshold": 0.99,
+    "name": "Gaussian_LDA",
+    "candidate": 0,
+    "params": {
+      "shrink": 0.01
+    },
+    "seed": 20261014,
+    "validation_accuracy": 0.992,
+    "validation_macro_f1": 0.9919967987194876,
+    "fit_seconds": 0.0017527999998492305
+  },
+  {
+    "threshold": 0.99,
+    "name": "Gaussian_LDA",
+    "candidate": 1,
+    "params": {
+      "shrink": 0.1
+    },
+    "seed": 20261014,
+    "validation_accuracy": 0.992,
+    "validation_macro_f1": 0.9919967987194876,
+    "fit_seconds": 0.001781699999810371
+  },
+  {
+    "threshold": 0.99,
+    "name": "Gaussian_LDA",
+    "candidate": 2,
+    "params": {
+      "shrink": 0.3
+    },
+    "seed": 20261014,
+    "validation_accuracy": 0.992,
+    "validation_macro_f1": 0.9919967987194876,
+    "fit_seconds": 0.001421699999809789
+  },
+  {
+    "threshold": 0.99,
+    "name": "RBF_SVM_SMO",
+    "candidate": 0,
+    "params": {
+      "C": 1.0,
+      "gamma": 0.25,
+      "seed": 20261014
+    },
+    "seed": 20261014,
+    "validation_accuracy": 0.992,
+    "validation_macro_f1": 0.9919967987194876,
+    "fit_seconds": 0.8729684999998426
+  },
+  {
+    "threshold": 0.99,
+    "name": "RBF_SVM_SMO",
+    "candidate": 1,
+    "params": {
+      "C": 1.0,
+      "gamma": 0.5,
+      "seed": 20261014
+    },
+    "seed": 20261014,
+    "validation_accuracy": 0.992,
+    "validation_macro_f1": 0.9919967987194876,
+    "fit_seconds": 1.2357683999998699
+  },
+  {
+    "threshold": 0.99,
+    "name": "RBF_SVM_SMO",
+    "candidate": 2,
+    "params": {
+      "C": 1.0,
+      "gamma": 1.0,
+      "seed": 20261014
+    },
+    "seed": 20261014,
+    "validation_accuracy": 0.996,
+    "validation_macro_f1": 0.9959983993597439,
+    "fit_seconds": 1.42053420000002
+  },
+  {
+    "threshold": 0.99,
+    "name": "RBF_SVM_SMO",
+    "candidate": 3,
+    "params": {
+      "C": 5.0,
+      "gamma": 0.25,
+      "seed": 20261014
+    },
+    "seed": 20261014,
+    "validation_accuracy": 0.992,
+    "validation_macro_f1": 0.9919967987194876,
+    "fit_seconds": 0.8275660000003882
+  },
+  {
+    "threshold": 0.99,
+    "name": "RBF_SVM_SMO",
+    "candidate": 4,
+    "params": {
+      "C": 5.0,
+      "gamma": 0.5,
+      "seed": 20261014
+    },
+    "seed": 20261014,
+    "validation_accuracy": 0.992,
+    "validation_macro_f1": 0.9919967987194876,
+    "fit_seconds": 1.1676284000000123
+  },
+  {
+    "threshold": 0.99,
+    "name": "RBF_SVM_SMO",
+    "candidate": 5,
+    "params": {
+      "C": 5.0,
+      "gamma": 1.0,
+      "seed": 20261014
+    },
+    "seed": 20261014,
+    "validation_accuracy": 0.996,
+    "validation_macro_f1": 0.9959983993597439,
+    "fit_seconds": 1.4929433000002064
+  },
+  {
+    "threshold": 0.99,
+    "name": "MLP",
+    "candidate": 0,
+    "params": {
+      "hidden": 48,
+      "reg": 0.0001,
+      "seed": 20261014
+    },
+    "seed": 20261014,
+    "validation_accuracy": 0.992,
+    "validation_macro_f1": 0.9919967987194876,
+    "fit_seconds": 0.34247089999962554
+  },
+  {
+    "threshold": 0.99,
+    "name": "MLP",
+    "candidate": 1,
+    "params": {
+      "hidden": 48,
+      "reg": 0.001,
+      "seed": 20261014
+    },
+    "seed": 20261014,
+    "validation_accuracy": 0.992,
+    "validation_macro_f1": 0.9919967987194876,
+    "fit_seconds": 0.3625795000002654
+  },
+  {
+    "threshold": 0.99,
+    "name": "MLP",
+    "candidate": 2,
+    "params": {
+      "hidden": 96,
+      "reg": 0.0001,
+      "seed": 20261014
+    },
+    "seed": 20261014,
+    "validation_accuracy": 0.996,
+    "validation_macro_f1": 0.9959983993597439,
+    "fit_seconds": 0.48785810000026686
+  },
+  {
+    "threshold": 0.99,
+    "name": "MLP",
+    "candidate": 3,
+    "params": {
+      "hidden": 96,
+      "reg": 0.001,
+      "seed": 20261014
+    },
+    "seed": 20261014,
+    "validation_accuracy": 0.996,
+    "validation_macro_f1": 0.9959983993597439,
+    "fit_seconds": 0.44898430000012013
+  }
+]

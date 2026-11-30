@@ -1,0 +1,588 @@
+[
+  {
+    "dataset": "course",
+    "name": "Ext_KMeans_Prototype",
+    "candidate": 0,
+    "params": {
+      "prototypes": 3,
+      "seed": 20261022
+    },
+    "validation_accuracy": 1.0,
+    "validation_macro_f1": 1.0,
+    "wall_seconds": 0.013869500000055268,
+    "cpu_seconds": 0.03125,
+    "sampled_process_peak_rss_mib": 66.33984375
+  },
+  {
+    "dataset": "course",
+    "name": "Ext_KMeans_Prototype",
+    "candidate": 1,
+    "params": {
+      "prototypes": 10,
+      "seed": 20261022
+    },
+    "validation_accuracy": 0.996,
+    "validation_macro_f1": 0.995998399359744,
+    "wall_seconds": 0.02988210000012259,
+    "cpu_seconds": 0.046875,
+    "sampled_process_peak_rss_mib": 66.46484375
+  },
+  {
+    "dataset": "course",
+    "name": "Ext_LVQ",
+    "candidate": 0,
+    "params": {
+      "prototypes": 3,
+      "epochs": 30,
+      "seed": 20261022
+    },
+    "validation_accuracy": 1.0,
+    "validation_macro_f1": 1.0,
+    "wall_seconds": 0.3872745999997278,
+    "cpu_seconds": 0.59375,
+    "sampled_process_peak_rss_mib": 67.359375
+  },
+  {
+    "dataset": "course",
+    "name": "Ext_LVQ",
+    "candidate": 1,
+    "params": {
+      "prototypes": 10,
+      "epochs": 30,
+      "seed": 20261022
+    },
+    "validation_accuracy": 0.996,
+    "validation_macro_f1": 0.995998399359744,
+    "wall_seconds": 0.5277373999997508,
+    "cpu_seconds": 0.765625,
+    "sampled_process_peak_rss_mib": 67.359375
+  },
+  {
+    "dataset": "course",
+    "name": "Ext_Nearest_Subspace",
+    "candidate": 0,
+    "params": {
+      "rank": 4
+    },
+    "validation_accuracy": 0.996,
+    "validation_macro_f1": 0.995998399359744,
+    "wall_seconds": 0.011140999999952328,
+    "cpu_seconds": 0.03125,
+    "sampled_process_peak_rss_mib": 67.73828125
+  },
+  {
+    "dataset": "course",
+    "name": "Ext_Nearest_Subspace",
+    "candidate": 1,
+    "params": {
+      "rank": 8
+    },
+    "validation_accuracy": 0.996,
+    "validation_macro_f1": 0.995998399359744,
+    "wall_seconds": 0.008251199999904202,
+    "cpu_seconds": 0.0,
+    "sampled_process_peak_rss_mib": 67.73828125
+  },
+  {
+    "dataset": "course",
+    "name": "Ext_Nearest_Subspace",
+    "candidate": 2,
+    "params": {
+      "rank": 16
+    },
+    "validation_accuracy": 0.992,
+    "validation_macro_f1": 0.9919967987194879,
+    "wall_seconds": 0.00897099999974671,
+    "cpu_seconds": 0.03125,
+    "sampled_process_peak_rss_mib": 67.73828125
+  },
+  {
+    "dataset": "course",
+    "name": "Ext_GMM",
+    "candidate": 0,
+    "params": {
+      "components": 2,
+      "reg": 0.01,
+      "seed": 20261022
+    },
+    "validation_accuracy": 0.996,
+    "validation_macro_f1": 0.995998399359744,
+    "wall_seconds": 0.039659799999753886,
+    "cpu_seconds": 0.078125,
+    "sampled_process_peak_rss_mib": 67.7890625
+  },
+  {
+    "dataset": "course",
+    "name": "Ext_GMM",
+    "candidate": 1,
+    "params": {
+      "components": 4,
+      "reg": 0.01,
+      "seed": 20261022
+    },
+    "validation_accuracy": 0.992,
+    "validation_macro_f1": 0.992,
+    "wall_seconds": 0.0720538000000488,
+    "cpu_seconds": 0.125,
+    "sampled_process_peak_rss_mib": 67.79296875
+  },
+  {
+    "dataset": "course",
+    "name": "Ext_GMM",
+    "candidate": 2,
+    "params": {
+      "components": 8,
+      "reg": 0.01,
+      "seed": 20261022
+    },
+    "validation_accuracy": 0.988,
+    "validation_macro_f1": 0.9879967987194878,
+    "wall_seconds": 0.09653589999970791,
+    "cpu_seconds": 0.1875,
+    "sampled_process_peak_rss_mib": 67.82421875
+  },
+  {
+    "dataset": "course",
+    "name": "Ext_Logistic_OVR",
+    "candidate": 0,
+    "params": {
+      "reg": 0.0001,
+      "seed": 20261022
+    },
+    "validation_accuracy": 0.992,
+    "validation_macro_f1": 0.9919967987194879,
+    "wall_seconds": 0.28667619999987437,
+    "cpu_seconds": 0.53125,
+    "sampled_process_peak_rss_mib": 67.83203125
+  },
+  {
+    "dataset": "course",
+    "name": "Ext_Logistic_OVR",
+    "candidate": 1,
+    "params": {
+      "reg": 0.001,
+      "seed": 20261022
+    },
+    "validation_accuracy": 0.996,
+    "validation_macro_f1": 0.995998399359744,
+    "wall_seconds": 0.2834698000001481,
+    "cpu_seconds": 0.515625,
+    "sampled_process_peak_rss_mib": 67.83203125
+  },
+  {
+    "dataset": "course",
+    "name": "Ext_Passive_Aggressive",
+    "candidate": 0,
+    "params": {
+      "C": 0.01,
+      "seed": 20261022
+    },
+    "validation_accuracy": 0.996,
+    "validation_macro_f1": 0.995998399359744,
+    "wall_seconds": 0.40667020000000775,
+    "cpu_seconds": 0.5625,
+    "sampled_process_peak_rss_mib": 68.21484375
+  },
+  {
+    "dataset": "course",
+    "name": "Ext_Passive_Aggressive",
+    "candidate": 1,
+    "params": {
+      "C": 0.1,
+      "seed": 20261022
+    },
+    "validation_accuracy": 0.996,
+    "validation_macro_f1": 0.995998399359744,
+    "wall_seconds": 0.420639299999948,
+    "cpu_seconds": 0.5625,
+    "sampled_process_peak_rss_mib": 68.21484375
+  },
+  {
+    "dataset": "course",
+    "name": "Ext_Kernel_Perceptron",
+    "candidate": 0,
+    "params": {
+      "gamma": 0.5,
+      "per_class": 60,
+      "seed": 20261022
+    },
+    "validation_accuracy": 0.984,
+    "validation_macro_f1": 0.984130539008056,
+    "wall_seconds": 0.018942299999707757,
+    "cpu_seconds": 0.03125,
+    "sampled_process_peak_rss_mib": 68.1953125
+  },
+  {
+    "dataset": "course",
+    "name": "Ext_Kernel_Perceptron",
+    "candidate": 1,
+    "params": {
+      "gamma": 2.0,
+      "per_class": 60,
+      "seed": 20261022
+    },
+    "validation_accuracy": 0.984,
+    "validation_macro_f1": 0.9839885954381753,
+    "wall_seconds": 0.014642800000274292,
+    "cpu_seconds": 0.03125,
+    "sampled_process_peak_rss_mib": 68.1953125
+  },
+  {
+    "dataset": "course",
+    "name": "Ext_Kernel_Fisher",
+    "candidate": 0,
+    "params": {
+      "gamma": 0.5,
+      "reg": 0.01,
+      "per_class": 40,
+      "seed": 20261022
+    },
+    "validation_accuracy": 0.996,
+    "validation_macro_f1": 0.995998399359744,
+    "wall_seconds": 0.027950500000315515,
+    "cpu_seconds": 0.046875,
+    "sampled_process_peak_rss_mib": 68.65625
+  },
+  {
+    "dataset": "course",
+    "name": "Ext_Kernel_Fisher",
+    "candidate": 1,
+    "params": {
+      "gamma": 2.0,
+      "reg": 0.01,
+      "per_class": 40,
+      "seed": 20261022
+    },
+    "validation_accuracy": 0.996,
+    "validation_macro_f1": 0.995998399359744,
+    "wall_seconds": 0.02513909999970565,
+    "cpu_seconds": 0.0625,
+    "sampled_process_peak_rss_mib": 68.5390625
+  },
+  {
+    "dataset": "course",
+    "name": "Ext_AdaBoost_SAMME",
+    "candidate": 0,
+    "params": {
+      "rounds": 80
+    },
+    "validation_accuracy": 0.62,
+    "validation_macro_f1": 0.5681556910213791,
+    "wall_seconds": 1.3015741999997772,
+    "cpu_seconds": 2.53125,
+    "sampled_process_peak_rss_mib": 68.7265625
+  },
+  {
+    "dataset": "course",
+    "name": "Ext_AdaBoost_SAMME",
+    "candidate": 1,
+    "params": {
+      "rounds": 160
+    },
+    "validation_accuracy": 0.88,
+    "validation_macro_f1": 0.8807061175023099,
+    "wall_seconds": 2.5797229000004336,
+    "cpu_seconds": 5.046875,
+    "sampled_process_peak_rss_mib": 68.7265625
+  },
+  {
+    "dataset": "course",
+    "name": "Ext_Bagging_CART",
+    "candidate": 0,
+    "params": {
+      "trees": 7,
+      "max_depth": 12,
+      "seed": 20261022
+    },
+    "validation_accuracy": 0.972,
+    "validation_macro_f1": 0.9719839782066673,
+    "wall_seconds": 3.5761021999996956,
+    "cpu_seconds": 3.53125,
+    "sampled_process_peak_rss_mib": 70.6484375
+  },
+  {
+    "dataset": "course",
+    "name": "Ext_Bagging_CART",
+    "candidate": 1,
+    "params": {
+      "trees": 15,
+      "max_depth": 12,
+      "seed": 20261022
+    },
+    "validation_accuracy": 0.972,
+    "validation_macro_f1": 0.9718973435528058,
+    "wall_seconds": 7.277866400000221,
+    "cpu_seconds": 7.015625,
+    "sampled_process_peak_rss_mib": 73.3203125
+  },
+  {
+    "dataset": "course",
+    "name": "Ext_Extra_Trees",
+    "candidate": 0,
+    "params": {
+      "trees": 31,
+      "seed": 20261022
+    },
+    "validation_accuracy": 1.0,
+    "validation_macro_f1": 1.0,
+    "wall_seconds": 1.1167552000001706,
+    "cpu_seconds": 1.109375,
+    "sampled_process_peak_rss_mib": 75.265625
+  },
+  {
+    "dataset": "course",
+    "name": "Ext_Extra_Trees",
+    "candidate": 1,
+    "params": {
+      "trees": 61,
+      "seed": 20261022
+    },
+    "validation_accuracy": 1.0,
+    "validation_macro_f1": 1.0,
+    "wall_seconds": 2.361239299999852,
+    "cpu_seconds": 2.296875,
+    "sampled_process_peak_rss_mib": 79.53515625
+  },
+  {
+    "dataset": "course",
+    "name": "Ext_Gradient_Boosting",
+    "candidate": 0,
+    "params": {
+      "rounds": 60,
+      "depth": 2
+    },
+    "validation_accuracy": 0.964,
+    "validation_macro_f1": 0.9641922153476775,
+    "wall_seconds": 2.5961930999997094,
+    "cpu_seconds": 5.09375,
+    "sampled_process_peak_rss_mib": 90.3359375
+  },
+  {
+    "dataset": "course",
+    "name": "Ext_Gradient_Boosting",
+    "candidate": 1,
+    "params": {
+      "rounds": 120,
+      "depth": 2
+    },
+    "validation_accuracy": 0.968,
+    "validation_macro_f1": 0.9680526056576477,
+    "wall_seconds": 5.283392299999832,
+    "cpu_seconds": 10.390625,
+    "sampled_process_peak_rss_mib": 98.484375
+  },
+  {
+    "dataset": "course",
+    "name": "Ext_RBF_Network",
+    "candidate": 0,
+    "params": {
+      "centers": 80,
+      "gamma": 1.0,
+      "reg": 1e-05,
+      "seed": 20261022
+    },
+    "validation_accuracy": 0.996,
+    "validation_macro_f1": 0.995998399359744,
+    "wall_seconds": 0.05053069999985382,
+    "cpu_seconds": 0.09375,
+    "sampled_process_peak_rss_mib": 87.296875
+  },
+  {
+    "dataset": "course",
+    "name": "Ext_RBF_Network",
+    "candidate": 1,
+    "params": {
+      "centers": 180,
+      "gamma": 1.0,
+      "reg": 1e-05,
+      "seed": 20261022
+    },
+    "validation_accuracy": 0.996,
+    "validation_macro_f1": 0.995998399359744,
+    "wall_seconds": 0.14397610000014538,
+    "cpu_seconds": 0.28125,
+    "sampled_process_peak_rss_mib": 89.46484375
+  },
+  {
+    "dataset": "course",
+    "name": "Ext_ELM",
+    "candidate": 0,
+    "params": {
+      "hidden": 128,
+      "reg": 0.0001,
+      "seed": 20261022
+    },
+    "validation_accuracy": 0.992,
+    "validation_macro_f1": 0.9919967987194879,
+    "wall_seconds": 0.004657299999962561,
+    "cpu_seconds": 0.03125,
+    "sampled_process_peak_rss_mib": 86.30078125
+  },
+  {
+    "dataset": "course",
+    "name": "Ext_ELM",
+    "candidate": 1,
+    "params": {
+      "hidden": 384,
+      "reg": 0.0001,
+      "seed": 20261022
+    },
+    "validation_accuracy": 0.996,
+    "validation_macro_f1": 0.995998399359744,
+    "wall_seconds": 0.020508600000084698,
+    "cpu_seconds": 0.03125,
+    "sampled_process_peak_rss_mib": 86.328125
+  },
+  {
+    "dataset": "course",
+    "name": "Ext_RFF_Ridge",
+    "candidate": 0,
+    "params": {
+      "hidden": 128,
+      "reg": 1e-05,
+      "gamma": 1.0,
+      "seed": 20261022
+    },
+    "validation_accuracy": 0.992,
+    "validation_macro_f1": 0.9919967987194879,
+    "wall_seconds": 0.00560170000017024,
+    "cpu_seconds": 0.03125,
+    "sampled_process_peak_rss_mib": 86.50390625
+  },
+  {
+    "dataset": "course",
+    "name": "Ext_RFF_Ridge",
+    "candidate": 1,
+    "params": {
+      "hidden": 384,
+      "reg": 1e-05,
+      "gamma": 1.0,
+      "seed": 20261022
+    },
+    "validation_accuracy": 0.996,
+    "validation_macro_f1": 0.995998399359744,
+    "wall_seconds": 0.021236399999907007,
+    "cpu_seconds": 0.03125,
+    "sampled_process_peak_rss_mib": 86.359375
+  },
+  {
+    "dataset": "course",
+    "name": "Ext_CRC",
+    "candidate": 0,
+    "params": {
+      "per_class": 30,
+      "reg": 0.001,
+      "seed": 20261022
+    },
+    "validation_accuracy": 0.992,
+    "validation_macro_f1": 0.9919983993597439,
+    "wall_seconds": 0.0014547000000675325,
+    "cpu_seconds": 0.0,
+    "sampled_process_peak_rss_mib": 86.578125
+  },
+  {
+    "dataset": "course",
+    "name": "Ext_CRC",
+    "candidate": 1,
+    "params": {
+      "per_class": 30,
+      "reg": 0.03,
+      "seed": 20261022
+    },
+    "validation_accuracy": 0.992,
+    "validation_macro_f1": 0.9919983993597439,
+    "wall_seconds": 0.0009807999999793537,
+    "cpu_seconds": 0.0,
+    "sampled_process_peak_rss_mib": 87.19921875
+  },
+  {
+    "dataset": "course",
+    "name": "Ext_SRC",
+    "candidate": 0,
+    "params": {
+      "per_class": 30,
+      "reg": 0.01,
+      "iterations": 160,
+      "seed": 20261022
+    },
+    "validation_accuracy": 0.996,
+    "validation_macro_f1": 0.9959983993597439,
+    "wall_seconds": 0.001193900000089343,
+    "cpu_seconds": 0.0,
+    "sampled_process_peak_rss_mib": 88.3984375
+  },
+  {
+    "dataset": "course",
+    "name": "Ext_SRC",
+    "candidate": 1,
+    "params": {
+      "per_class": 30,
+      "reg": 0.05,
+      "iterations": 160,
+      "seed": 20261022
+    },
+    "validation_accuracy": 1.0,
+    "validation_macro_f1": 1.0,
+    "wall_seconds": 0.0019260999997641193,
+    "cpu_seconds": 0.0,
+    "sampled_process_peak_rss_mib": 86.67578125
+  },
+  {
+    "dataset": "course",
+    "name": "Ext_Multinomial_NB",
+    "candidate": 0,
+    "params": {
+      "alpha": 0.1
+    },
+    "validation_accuracy": 0.988,
+    "validation_macro_f1": 0.9879855788469234,
+    "wall_seconds": 0.0011736999999811815,
+    "cpu_seconds": 0.015625,
+    "sampled_process_peak_rss_mib": 90.16796875
+  },
+  {
+    "dataset": "course",
+    "name": "Ext_Multinomial_NB",
+    "candidate": 1,
+    "params": {
+      "alpha": 1.0
+    },
+    "validation_accuracy": 0.988,
+    "validation_macro_f1": 0.9879855788469234,
+    "wall_seconds": 0.0012969999997949344,
+    "cpu_seconds": 0.0,
+    "sampled_process_peak_rss_mib": 90.25390625
+  },
+  {
+    "dataset": "course",
+    "name": "Ext_NMF",
+    "candidate": 0,
+    "params": {
+      "rank": 6,
+      "iterations": 100,
+      "inference_iterations": 100,
+      "seed": 20261022
+    },
+    "validation_accuracy": 0.996,
+    "validation_macro_f1": 0.995998399359744,
+    "wall_seconds": 0.20507769999994707,
+    "cpu_seconds": 0.390625,
+    "sampled_process_peak_rss_mib": 94.18359375
+  },
+  {
+    "dataset": "course",
+    "name": "Ext_NMF",
+    "candidate": 1,
+    "params": {
+      "rank": 12,
+      "iterations": 100,
+      "inference_iterations": 100,
+      "seed": 20261022
+    },
+    "validation_accuracy": 0.996,
+    "validation_macro_f1": 0.995998399359744,
+    "wall_seconds": 0.1978228000002673,
+    "cpu_seconds": 0.375,
+    "sampled_process_peak_rss_mib": 91.0078125
+  }
+]

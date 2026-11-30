@@ -1,0 +1,128 @@
+[
+  {
+    "mode": "raw",
+    "feature": "pixels",
+    "dim": 48,
+    "validation_accuracy": 0.88,
+    "macro_f1": 0.8799478517710689
+  },
+  {
+    "mode": "raw",
+    "feature": "zoning",
+    "dim": 48,
+    "validation_accuracy": 0.956,
+    "macro_f1": 0.956486050006969
+  },
+  {
+    "mode": "raw",
+    "feature": "hog",
+    "dim": 48,
+    "validation_accuracy": 0.972,
+    "macro_f1": 0.9721428263613138
+  },
+  {
+    "mode": "raw",
+    "feature": "combined",
+    "dim": 48,
+    "validation_accuracy": 0.984,
+    "macro_f1": 0.9840706128605288
+  },
+  {
+    "mode": "center",
+    "feature": "pixels",
+    "dim": 48,
+    "validation_accuracy": 0.98,
+    "macro_f1": 0.9799777603349031
+  },
+  {
+    "mode": "center",
+    "feature": "zoning",
+    "dim": 48,
+    "validation_accuracy": 0.98,
+    "macro_f1": 0.9800624095792163
+  },
+  {
+    "mode": "center",
+    "feature": "hog",
+    "dim": 48,
+    "validation_accuracy": 0.996,
+    "macro_f1": 0.995998399359744
+  },
+  {
+    "mode": "center",
+    "feature": "combined",
+    "dim": 48,
+    "validation_accuracy": 0.988,
+    "macro_f1": 0.9879855788469234
+  },
+  {
+    "mode": "deskew",
+    "feature": "pixels",
+    "dim": 48,
+    "validation_accuracy": 0.98,
+    "macro_f1": 0.9799777603349031
+  },
+  {
+    "mode": "deskew",
+    "feature": "zoning",
+    "dim": 48,
+    "validation_accuracy": 0.972,
+    "macro_f1": 0.9718237294917967
+  },
+  {
+    "mode": "deskew",
+    "feature": "hog",
+    "dim": 48,
+    "validation_accuracy": 0.996,
+    "macro_f1": 0.995998399359744
+  },
+  {
+    "mode": "deskew",
+    "feature": "combined",
+    "dim": 48,
+    "validation_accuracy": 0.992,
+    "macro_f1": 0.9919871794871795
+  },
+  {
+    "mode": "center",
+    "feature": "hog",
+    "dim": 8,
+    "validation_accuracy": 0.996,
+    "macro_f1": 0.995998399359744
+  },
+  {
+    "mode": "center",
+    "feature": "hog",
+    "dim": 16,
+    "validation_accuracy": 0.996,
+    "macro_f1": 0.995998399359744
+  },
+  {
+    "mode": "center",
+    "feature": "hog",
+    "dim": 32,
+    "validation_accuracy": 0.996,
+    "macro_f1": 0.995998399359744
+  },
+  {
+    "mode": "center",
+    "feature": "hog",
+    "dim": 64,
+    "validation_accuracy": 0.996,
+    "macro_f1": 0.995998399359744
+  },
+  {
+    "mode": "center",
+    "feature": "hog",
+    "dim": 96,
+    "validation_accuracy": 0.996,
+    "macro_f1": 0.995998399359744
+  },
+  {
+    "mode": "center",
+    "feature": "hog",
+    "dim": 128,
+    "validation_accuracy": 0.996,
+    "macro_f1": 0.995998399359744
+  }
+]

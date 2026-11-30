@@ -1,0 +1,80 @@
+[
+  {
+    "a": "Weighted_kNN",
+    "b": "Gaussian_LDA",
+    "a_only_correct": 0,
+    "b_only_correct": 0,
+    "mcnemar_exact_p": 1.0,
+    "accuracy_difference": 0.0,
+    "paired_bootstrap95": [
+      0.0,
+      0.0
+    ],
+    "holm_p": 1.0
+  },
+  {
+    "a": "Weighted_kNN",
+    "b": "RBF_SVM_SMO",
+    "a_only_correct": 0,
+    "b_only_correct": 0,
+    "mcnemar_exact_p": 1.0,
+    "accuracy_difference": 0.0,
+    "paired_bootstrap95": [
+      0.0,
+      0.0
+    ],
+    "holm_p": 1.0
+  },
+  {
+    "a": "Weighted_kNN",
+    "b": "MLP",
+    "a_only_correct": 0,
+    "b_only_correct": 0,
+    "mcnemar_exact_p": 1.0,
+    "accuracy_difference": 0.0,
+    "paired_bootstrap95": [
+      0.0,
+      0.0
+    ],
+    "holm_p": 1.0
+  },
+  {
+    "a": "Gaussian_LDA",
+    "b": "RBF_SVM_SMO",
+    "a_only_correct": 0,
+    "b_only_correct": 0,
+    "mcnemar_exact_p": 1.0,
+    "accuracy_difference": 0.0,
+    "paired_bootstrap95": [
+      0.0,
+      0.0
+    ],
+    "holm_p": 1.0
+  },
+  {
+    "a": "Gaussian_LDA",
+    "b": "MLP",
+    "a_only_correct": 0,
+    "b_only_correct": 0,
+    "mcnemar_exact_p": 1.0,
+    "accuracy_difference": 0.0,
+    "paired_bootstrap95": [
+      0.0,
+      0.0
+    ],
+    "holm_p": 1.0
+  },
+  {
+    "a": "RBF_SVM_SMO",
+    "b": "MLP",
+    "a_only_correct": 0,
+    "b_only_correct": 0,
+    "mcnemar_exact_p": 1.0,
+    "accuracy_difference": 0.0,
+    "paired_bootstrap95": [
+      0.0,
+      0.0
+    ],
+    "holm_p": 1.0
+  }
+]

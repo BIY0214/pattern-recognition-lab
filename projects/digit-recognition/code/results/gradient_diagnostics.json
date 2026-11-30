@@ -1,0 +1,14 @@
+{
+  "softmax_absolute_max_errors_W_b": [
+    1.5832585242847586e-11,
+    9.454506622041947e-12
+  ],
+  "MLP_absolute_max_errors_W1_b1_W2_b2": [
+    9.382244980926657e-12,
+    9.951829399619527e-12,
+    5.6259217662106564e-12,
+    4.702780699583631e-12
+  ],
+  "all_below_1e-7": true,
+  "reproduction": "seeds, arrays and numerical_gradient are exactly those of tests/test_core.py"
+}

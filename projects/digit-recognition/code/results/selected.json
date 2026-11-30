@@ -1,0 +1,140 @@
+{
+  "Centroid": {
+    "params": {},
+    "validation_accuracy": 0.996
+  },
+  "1NN": {
+    "params": {
+      "k": 1
+    },
+    "validation_accuracy": 0.996
+  },
+  "kNN": {
+    "params": {
+      "k": 5
+    },
+    "validation_accuracy": 1.0
+  },
+  "Weighted_kNN": {
+    "params": {
+      "k": 5,
+      "weighted": true
+    },
+    "validation_accuracy": 1.0
+  },
+  "Gaussian_NB": {
+    "params": {
+      "smoothing": 0.001
+    },
+    "validation_accuracy": 1.0
+  },
+  "Bernoulli_NB": {
+    "params": {
+      "threshold": 0.1
+    },
+    "validation_accuracy": 0.976
+  },
+  "Gaussian_LDA": {
+    "params": {
+      "shrink": 0.1
+    },
+    "validation_accuracy": 1.0
+  },
+  "Gaussian_QDA": {
+    "params": {
+      "quadratic": true,
+      "shrink": 0.3
+    },
+    "validation_accuracy": 1.0
+  },
+  "Fisher_OVO": {
+    "params": {
+      "shrink": 0.01
+    },
+    "validation_accuracy": 1.0
+  },
+  "Perceptron": {
+    "params": {
+      "averaged": false,
+      "epochs": 30,
+      "seed": 20261014
+    },
+    "validation_accuracy": 0.992
+  },
+  "Averaged_Perceptron": {
+    "params": {
+      "epochs": 30,
+      "seed": 20261014
+    },
+    "validation_accuracy": 0.992
+  },
+  "LMSE": {
+    "params": {
+      "reg": 0.01
+    },
+    "validation_accuracy": 0.984
+  },
+  "Ho_Kashyap": {
+    "params": {
+      "epochs": 100
+    },
+    "validation_accuracy": 0.992
+  },
+  "Softmax": {
+    "params": {
+      "reg": 0.0001,
+      "seed": 20261014
+    },
+    "validation_accuracy": 0.996
+  },
+  "Linear_SVM": {
+    "params": {
+      "reg": 0.01,
+      "seed": 20261014
+    },
+    "validation_accuracy": 0.996
+  },
+  "RBF_SVM_SMO": {
+    "params": {
+      "C": 1.0,
+      "gamma": 0.25,
+      "seed": 20261014
+    },
+    "validation_accuracy": 0.996
+  },
+  "Parzen": {
+    "params": {
+      "bandwidth": 0.15
+    },
+    "validation_accuracy": 0.996
+  },
+  "RBF_Kernel_Ridge": {
+    "params": {
+      "reg": 0.001,
+      "gamma": 0.5
+    },
+    "validation_accuracy": 0.996
+  },
+  "CART": {
+    "params": {
+      "max_depth": 10,
+      "seed": 20261014
+    },
+    "validation_accuracy": 0.944
+  },
+  "Random_Forest": {
+    "params": {
+      "trees": 31,
+      "seed": 20261014
+    },
+    "validation_accuracy": 0.996
+  },
+  "MLP": {
+    "params": {
+      "hidden": 48,
+      "reg": 0.0001,
+      "seed": 20261014
+    },
+    "validation_accuracy": 0.996
+  }
+}

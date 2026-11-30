@@ -1,0 +1,16 @@
+{
+  "models": [
+    "Ext_AdaBoost_SAMME",
+    "Ext_Gradient_Boosting"
+  ],
+  "datasets": [
+    "course",
+    "mnist"
+  ],
+  "features": [
+    "HOG_PCA48",
+    "HOG324"
+  ],
+  "parameters": "frozen benchmark validation selections",
+  "evaluation": "existing validation partition only; no primary test evaluation or model replacement"
+}

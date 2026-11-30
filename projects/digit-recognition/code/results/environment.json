@@ -1,0 +1,33 @@
+{
+  "time_local": "2026-10-14T09:32:53.692009+08:00",
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 16:37:03) [MSC v.1929 64 bit (AMD64)]",
+  "numpy": "2.1.3",
+  "platform": "Windows-11-10.0.26100-SP0",
+  "processor": "AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD",
+  "thread_limit": 2,
+  "threadpool": [
+    {
+      "user_api": "blas",
+      "internal_api": "mkl",
+      "num_threads": 2,
+      "prefix": "mkl_rt",
+      "version": "2023.1-Product",
+      "threading_layer": "intel"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 16,
+      "prefix": "libiomp",
+      "version": null
+    }
+  ],
+  "source_sha256": {
+    "algorithms.py": "72b979c1ed049ec27e048a113f27ec2479222c68d5d210ecd4b3cd68c763a5f6",
+    "data.py": "8af7e123bec445b79773646446ddc9f9e18c58df7df0b0454d736c1e419f8f3b",
+    "experiments.py": "41221a35b9c68dbe9480491c655470450a2ad1866215a070d81aefefe474ba47",
+    "features.py": "0c8105cb1b75b27661b139fac5990344673a8f9eb64d97d5d0a7ea1366279276",
+    "mnist_extension.py": "c9e899bd401dfc431186b693fc7ffa36e41855b441aed2d0fb5933dfe2a32dc7",
+    "similarity_audit.py": "5e75920dd1f1c4da9c0f11b92357344dfccc09585f79237451c1008551b75ab8"
+  }
+}

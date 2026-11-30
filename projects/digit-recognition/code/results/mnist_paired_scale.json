@@ -1,0 +1,84 @@
+{
+  "protocol": "exploratory paired reanalysis; same official test; no model selection or new training",
+  "n": 10000,
+  "small_correct": 9720,
+  "full_correct": 9805,
+  "both_correct": 9672,
+  "both_wrong": 147,
+  "recovered": 133,
+  "regressed": 48,
+  "accuracy_difference": 0.0085,
+  "exact_mcnemar_two_sided_p": 1.9859524397639595e-10,
+  "paired_bootstrap95": [
+    0.0059,
+    0.0112
+  ],
+  "bootstrap_repeats": 5000,
+  "seed": 20261014,
+  "per_class": [
+    {
+      "label": 0,
+      "n": 980,
+      "small_errors": 10,
+      "full_errors": 10
+    },
+    {
+      "label": 1,
+      "n": 1135,
+      "small_errors": 9,
+      "full_errors": 12
+    },
+    {
+      "label": 2,
+      "n": 1032,
+      "small_errors": 20,
+      "full_errors": 17
+    },
+    {
+      "label": 3,
+      "n": 1010,
+      "small_errors": 37,
+      "full_errors": 24
+    },
+    {
+      "label": 4,
+      "n": 982,
+      "small_errors": 48,
+      "full_errors": 22
+    },
+    {
+      "label": 5,
+      "n": 892,
+      "small_errors": 30,
+      "full_errors": 13
+    },
+    {
+      "label": 6,
+      "n": 958,
+      "small_errors": 11,
+      "full_errors": 12
+    },
+    {
+      "label": 7,
+      "n": 1028,
+      "small_errors": 34,
+      "full_errors": 32
+    },
+    {
+      "label": 8,
+      "n": 974,
+      "small_errors": 28,
+      "full_errors": 17
+    },
+    {
+      "label": 9,
+      "n": 1009,
+      "small_errors": 53,
+      "full_errors": 36
+    }
+  ],
+  "source_sha256": {
+    "mnist_MLP_predictions.npz": "5dcccbe5ac3e08d41b34203156c41600b1728ceb19d09431f6e1ecc2b0110f10",
+    "mnist_full_MLP_predictions.npz": "c9a9dc51b67ce925f51b48d89e4698fdc16e8395b57266c78e5b3f9849eeaa52"
+  }
+}

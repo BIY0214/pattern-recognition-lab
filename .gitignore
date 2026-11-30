@@ -1,5 +1,6 @@
-# Local runtime, caches and editor files
-/runtime/
+# Local datasets, recordings, runtime bundles, caches and credentials
+**/data/
+**/runtime/
 __pycache__/
 *.py[cod]
 .pytest_cache/
@@ -8,33 +9,32 @@ venv/
 *.log
 *.part
 *.tmp
-.DS_Store
-Thumbs.db
-.idea/
-.vscode/
 .env
 .env.*
 *.pem
 *.key
-
-# Personal deliverables and third-party video/data remain local
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
 *.pdf
 *.docx
 *.zip
 *.tar
 *.mp4
 *.mov
-/启动实验平台.cmd
-/code/data/
-/code/web/media/*
-!/code/web/media/examples.json
+**/启动*.cmd
 
-# Images containing source RGB footage or personal reference footage
-/code/figures/real_examples.png
-/code/figures/clip_predictions.png
-/code/figures/demo_recognition.jpg
-/code/figures/demo_reextract.jpg
-/code/figures/ui_follow_*.jpg
+# Third-party RGB clips are restored locally
+/projects/action-quality/code/web/media/*
+!/projects/action-quality/code/web/media/examples.json
 
-# Internal browser-flow record, not an experiment result
-/code/results/interaction_demo.json
+# Internal records rather than research outputs
+**/results/verification.json
+**/results/preservation_audit.json
+**/results/interaction_demo.json
+**/assets/artifact.json
+**/assets/artifact.md
+
+# Temporary local showcase services and visual checks
+.preview/

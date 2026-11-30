@@ -1,0 +1,97 @@
+{
+  "index": 168,
+  "label": 1,
+  "prediction": 7,
+  "path": [
+    {
+      "pc": 1,
+      "threshold": -3.906668246962299,
+      "value": -3.377448108697496,
+      "branch": "right",
+      "node_train_n": 1010
+    },
+    {
+      "pc": 2,
+      "threshold": 4.2666721457658605,
+      "value": -0.22768970940310673,
+      "branch": "left",
+      "node_train_n": 829
+    },
+    {
+      "pc": 4,
+      "threshold": -4.600006305124133,
+      "value": 1.2071423713664278,
+      "branch": "right",
+      "node_train_n": 734
+    },
+    {
+      "pc": 6,
+      "threshold": 0.43386212910138355,
+      "value": 2.582404571482528,
+      "branch": "right",
+      "node_train_n": 650
+    },
+    {
+      "pc": 5,
+      "threshold": 1.8231838339293736,
+      "value": 0.04098521358503451,
+      "branch": "left",
+      "node_train_n": 325
+    },
+    {
+      "pc": 2,
+      "threshold": -0.9753877188381272,
+      "value": -0.22768970940310673,
+      "branch": "right",
+      "node_train_n": 225
+    },
+    {
+      "pc": 5,
+      "threshold": -1.8638840916871469,
+      "value": 0.04098521358503451,
+      "branch": "right",
+      "node_train_n": 113
+    },
+    {
+      "pc": 7,
+      "threshold": 0.7105882380178694,
+      "value": 3.226530941636432,
+      "branch": "right",
+      "node_train_n": 20
+    },
+    {
+      "pc": 1,
+      "threshold": -3.544609279752848,
+      "value": -3.377448108697496,
+      "branch": "right",
+      "node_train_n": 8
+    }
+  ],
+  "leaf_train_n": 3,
+  "leaf_counts": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    2,
+    0,
+    0
+  ],
+  "leaf_smoothed_scores": [
+    0.07692307692307693,
+    0.07692307692307693,
+    0.07692307692307693,
+    0.07692307692307693,
+    0.07692307692307693,
+    0.07692307692307693,
+    0.15384615384615385,
+    0.23076923076923078,
+    0.07692307692307693,
+    0.07692307692307693
+  ],
+  "feature_interpretation": "PCA coordinates after global RMS scaling, not individual image pixels",
+  "selection": "first wrong row in stored primary test ordering, no visual cherry picking"
+}

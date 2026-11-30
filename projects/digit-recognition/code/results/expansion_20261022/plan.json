@@ -1,0 +1,401 @@
+{
+  "seed": 20261022,
+  "legacy_split_seed": 20261014,
+  "datasets": {
+    "course": [
+      760,
+      250,
+      250
+    ],
+    "mnist": [
+      5000,
+      1000,
+      10000
+    ],
+    "group097": [
+      765,
+      248,
+      247
+    ]
+  },
+  "selection": "highest validation accuracy, ties first candidate; refit train+validation; test once",
+  "feature": "same existing image normalization; hand HOG; train-fitted PCA48/global RMS except nonnegative methods",
+  "dictionary": "KernelPerceptron <=60/class; KernelFisher <=40/class; CRC/SRC <=30/class, seeded training-only selection",
+  "counting": {
+    "new_independent_methods": 17,
+    "additional_variants": [
+      "Ext_Logistic_OVR",
+      "Ext_RFF_Ridge"
+    ]
+  },
+  "runtime": "2 BLAS threads; fit_seconds excludes shared feature/PCA preparation; predict time includes model scoring only",
+  "rss": "sampled absolute process RSS during classifier training, 20 ms interval; not isolated per-model allocated memory",
+  "studies": {
+    "cross_domain": [
+      "Ext_LVQ",
+      "Ext_GMM",
+      "Ext_Kernel_Fisher",
+      "Ext_ELM",
+      "Ext_CRC",
+      "Ext_SRC"
+    ],
+    "robustness": [
+      "Ext_LVQ",
+      "Ext_GMM",
+      "Ext_Extra_Trees",
+      "Ext_ELM",
+      "Ext_CRC",
+      "Ext_SRC"
+    ],
+    "validation_features": [
+      "Ext_GMM",
+      "Ext_Nearest_Subspace",
+      "Ext_ELM",
+      "Ext_CRC"
+    ],
+    "feature_dimensions": [
+      16,
+      48,
+      96,
+      null
+    ],
+    "learning_models": [
+      "Ext_LVQ",
+      "Ext_GMM",
+      "Ext_ELM"
+    ],
+    "learning_fraction": [
+      0.2,
+      0.5,
+      1.0
+    ]
+  },
+  "specifications": [
+    {
+      "name": "Ext_KMeans_Prototype",
+      "class": "KMeansPrototype",
+      "grid": [
+        {
+          "prototypes": 3
+        },
+        {
+          "prototypes": 10
+        }
+      ],
+      "additional_family": true,
+      "feature": "hog",
+      "pca": 48
+    },
+    {
+      "name": "Ext_LVQ",
+      "class": "LVQ",
+      "grid": [
+        {
+          "prototypes": 3,
+          "epochs": 30
+        },
+        {
+          "prototypes": 10,
+          "epochs": 30
+        }
+      ],
+      "additional_family": true,
+      "feature": "hog",
+      "pca": 48
+    },
+    {
+      "name": "Ext_Nearest_Subspace",
+      "class": "NearestSubspace",
+      "grid": [
+        {
+          "rank": 4
+        },
+        {
+          "rank": 8
+        },
+        {
+          "rank": 16
+        }
+      ],
+      "additional_family": true,
+      "feature": "hog",
+      "pca": 48
+    },
+    {
+      "name": "Ext_GMM",
+      "class": "GaussianMixtureClassifier",
+      "grid": [
+        {
+          "components": 2,
+          "reg": 0.01
+        },
+        {
+          "components": 4,
+          "reg": 0.01
+        },
+        {
+          "components": 8,
+          "reg": 0.01
+        }
+      ],
+      "additional_family": true,
+      "feature": "hog",
+      "pca": 48
+    },
+    {
+      "name": "Ext_Logistic_OVR",
+      "class": "LogisticOVR",
+      "grid": [
+        {
+          "reg": 0.0001
+        },
+        {
+          "reg": 0.001
+        }
+      ],
+      "additional_family": false,
+      "feature": "hog",
+      "pca": 48
+    },
+    {
+      "name": "Ext_Passive_Aggressive",
+      "class": "PassiveAggressive",
+      "grid": [
+        {
+          "C": 0.01
+        },
+        {
+          "C": 0.1
+        }
+      ],
+      "additional_family": true,
+      "feature": "hog",
+      "pca": 48
+    },
+    {
+      "name": "Ext_Kernel_Perceptron",
+      "class": "KernelPerceptron",
+      "grid": [
+        {
+          "gamma": 0.5,
+          "per_class": 60
+        },
+        {
+          "gamma": 2.0,
+          "per_class": 60
+        }
+      ],
+      "additional_family": true,
+      "feature": "hog",
+      "pca": 48
+    },
+    {
+      "name": "Ext_Kernel_Fisher",
+      "class": "KernelFisher",
+      "grid": [
+        {
+          "gamma": 0.5,
+          "reg": 0.01,
+          "per_class": 40
+        },
+        {
+          "gamma": 2.0,
+          "reg": 0.01,
+          "per_class": 40
+        }
+      ],
+      "additional_family": true,
+      "feature": "hog",
+      "pca": 48
+    },
+    {
+      "name": "Ext_AdaBoost_SAMME",
+      "class": "AdaBoostSAMME",
+      "grid": [
+        {
+          "rounds": 80
+        },
+        {
+          "rounds": 160
+        }
+      ],
+      "additional_family": true,
+      "feature": "hog",
+      "pca": 48
+    },
+    {
+      "name": "Ext_Bagging_CART",
+      "class": "BaggingCART",
+      "grid": [
+        {
+          "trees": 7,
+          "max_depth": 12
+        },
+        {
+          "trees": 15,
+          "max_depth": 12
+        }
+      ],
+      "additional_family": true,
+      "feature": "hog",
+      "pca": 48
+    },
+    {
+      "name": "Ext_Extra_Trees",
+      "class": "ExtraTrees",
+      "grid": [
+        {
+          "trees": 31
+        },
+        {
+          "trees": 61
+        }
+      ],
+      "additional_family": true,
+      "feature": "hog",
+      "pca": 48
+    },
+    {
+      "name": "Ext_Gradient_Boosting",
+      "class": "GradientBoosting",
+      "grid": [
+        {
+          "rounds": 60,
+          "depth": 2
+        },
+        {
+          "rounds": 120,
+          "depth": 2
+        }
+      ],
+      "additional_family": true,
+      "feature": "hog",
+      "pca": 48
+    },
+    {
+      "name": "Ext_RBF_Network",
+      "class": "RBFNetwork",
+      "grid": [
+        {
+          "centers": 80,
+          "gamma": 1.0,
+          "reg": 1e-05
+        },
+        {
+          "centers": 180,
+          "gamma": 1.0,
+          "reg": 1e-05
+        }
+      ],
+      "additional_family": true,
+      "feature": "hog",
+      "pca": 48
+    },
+    {
+      "name": "Ext_ELM",
+      "class": "ExtremeLearningMachine",
+      "grid": [
+        {
+          "hidden": 128,
+          "reg": 0.0001
+        },
+        {
+          "hidden": 384,
+          "reg": 0.0001
+        }
+      ],
+      "additional_family": true,
+      "feature": "hog",
+      "pca": 48
+    },
+    {
+      "name": "Ext_RFF_Ridge",
+      "class": "RandomFourierRidge",
+      "grid": [
+        {
+          "hidden": 128,
+          "reg": 1e-05,
+          "gamma": 1.0
+        },
+        {
+          "hidden": 384,
+          "reg": 1e-05,
+          "gamma": 1.0
+        }
+      ],
+      "additional_family": false,
+      "feature": "hog",
+      "pca": 48
+    },
+    {
+      "name": "Ext_CRC",
+      "class": "CollaborativeRepresentation",
+      "grid": [
+        {
+          "per_class": 30,
+          "reg": 0.001
+        },
+        {
+          "per_class": 30,
+          "reg": 0.03
+        }
+      ],
+      "additional_family": true,
+      "feature": "hog",
+      "pca": 48
+    },
+    {
+      "name": "Ext_SRC",
+      "class": "SparseRepresentation",
+      "grid": [
+        {
+          "per_class": 30,
+          "reg": 0.01,
+          "iterations": 160
+        },
+        {
+          "per_class": 30,
+          "reg": 0.05,
+          "iterations": 160
+        }
+      ],
+      "additional_family": true,
+      "feature": "hog",
+      "pca": 48
+    },
+    {
+      "name": "Ext_Multinomial_NB",
+      "class": "MultinomialNB",
+      "grid": [
+        {
+          "alpha": 0.1
+        },
+        {
+          "alpha": 1.0
+        }
+      ],
+      "additional_family": true,
+      "feature": "hog",
+      "pca": null
+    },
+    {
+      "name": "Ext_NMF",
+      "class": "NMFClassifier",
+      "grid": [
+        {
+          "rank": 6,
+          "iterations": 100,
+          "inference_iterations": 100
+        },
+        {
+          "rank": 12,
+          "iterations": 100,
+          "inference_iterations": 100
+        }
+      ],
+      "additional_family": true,
+      "feature": "hog",
+      "pca": null
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "description": "all 1260 labelled images used for training; 150 matched duplicate images used as alleged test",
+  "n": 150,
+  "exact_training_matches": 150,
+  "inferred_labels_from_duplicate_hash": true,
+  "apparent_accuracy": 1.0,
+  "clean_1nn_accuracy": 1.0
+}

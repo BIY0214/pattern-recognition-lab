@@ -1,0 +1,122 @@
+[
+  {
+    "dataset": "course",
+    "n_train": 760,
+    "n_validation_queries": 60,
+    "class_counts": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "selection": "first six validation indices per class",
+    "iteration_cap": 160,
+    "lambda_value": 0.05,
+    "validation_accuracy": 1.0,
+    "mean_nonzero_coefficients": 18.5,
+    "seconds": 0.07744260000072245,
+    "iterations": 160,
+    "relative_change": 0.0021355842161904517,
+    "max_kkt_violation": 0.0032707902270936243,
+    "objective_checkpoints": [
+      15.627030018798308,
+      6.245016718505248
+    ]
+  },
+  {
+    "dataset": "course",
+    "n_train": 760,
+    "n_validation_queries": 60,
+    "class_counts": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "selection": "first six validation indices per class",
+    "iteration_cap": 640,
+    "lambda_value": 0.05,
+    "validation_accuracy": 1.0,
+    "mean_nonzero_coefficients": 17.916666666666668,
+    "seconds": 0.21863330000087444,
+    "iterations": 640,
+    "relative_change": 0.00016308111704235723,
+    "max_kkt_violation": 0.0002662511989750607,
+    "objective_checkpoints": [
+      15.627030018798308,
+      6.2426325551270185
+    ]
+  },
+  {
+    "dataset": "mnist",
+    "n_train": 5000,
+    "n_validation_queries": 60,
+    "class_counts": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "selection": "first six validation indices per class",
+    "iteration_cap": 160,
+    "lambda_value": 0.01,
+    "validation_accuracy": 0.9333333333333333,
+    "mean_nonzero_coefficients": 56.43333333333333,
+    "seconds": 0.07543880000048375,
+    "iterations": 160,
+    "relative_change": 0.004177675124240992,
+    "max_kkt_violation": 0.019867348827958754,
+    "objective_checkpoints": [
+      14.393224167960247,
+      2.038487878395154
+    ]
+  },
+  {
+    "dataset": "mnist",
+    "n_train": 5000,
+    "n_validation_queries": 60,
+    "class_counts": [
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6,
+      6
+    ],
+    "selection": "first six validation indices per class",
+    "iteration_cap": 640,
+    "lambda_value": 0.01,
+    "validation_accuracy": 0.9333333333333333,
+    "mean_nonzero_coefficients": 42.46666666666667,
+    "seconds": 0.2487768999999389,
+    "iterations": 640,
+    "relative_change": 0.00031446328322581814,
+    "max_kkt_violation": 0.0002321667375612367,
+    "objective_checkpoints": [
+      14.393224167960247,
+      2.0239042058840147
+    ]
+  }
+]

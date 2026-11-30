@@ -1,0 +1,66 @@
+[
+  {
+    "dataset": "course",
+    "n_train": 760,
+    "n_validation_queries": 64,
+    "iteration_cap": 160,
+    "lambda": 0.05,
+    "mean_nonzero_coefficients": 13.921875,
+    "validation_accuracy": 1.0,
+    "iterations": 160,
+    "relative_change": 0.002734951722222904,
+    "max_kkt_violation": 0.005284313235373851,
+    "objective_checkpoints": [
+      14.992445835777389,
+      5.2425734360679055
+    ]
+  },
+  {
+    "dataset": "course",
+    "n_train": 760,
+    "n_validation_queries": 64,
+    "iteration_cap": 640,
+    "lambda": 0.05,
+    "mean_nonzero_coefficients": 12.921875,
+    "validation_accuracy": 1.0,
+    "iterations": 640,
+    "relative_change": 0.00017577885776129938,
+    "max_kkt_violation": 0.0002790876859689248,
+    "objective_checkpoints": [
+      14.992445835777389,
+      5.236606570907799
+    ]
+  },
+  {
+    "dataset": "mnist",
+    "n_train": 5000,
+    "n_validation_queries": 64,
+    "iteration_cap": 160,
+    "lambda": 0.01,
+    "mean_nonzero_coefficients": 55.609375,
+    "validation_accuracy": 0.96875,
+    "iterations": 160,
+    "relative_change": 0.004053407932764828,
+    "max_kkt_violation": 0.019891286197031156,
+    "objective_checkpoints": [
+      13.937921953560542,
+      2.043993274690752
+    ]
+  },
+  {
+    "dataset": "mnist",
+    "n_train": 5000,
+    "n_validation_queries": 64,
+    "iteration_cap": 640,
+    "lambda": 0.01,
+    "mean_nonzero_coefficients": 43.125,
+    "validation_accuracy": 0.96875,
+    "iterations": 640,
+    "relative_change": 0.0003027818912253288,
+    "max_kkt_violation": 0.0003272254983083499,
+    "objective_checkpoints": [
+      13.937921953560542,
+      2.0314890481227517
+    ]
+  }
+]

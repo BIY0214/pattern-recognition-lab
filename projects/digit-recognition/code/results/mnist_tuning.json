@@ -1,0 +1,111 @@
+[
+  {
+    "name": "Centroid",
+    "candidate": 0,
+    "params": {},
+    "seed": 20261014,
+    "validation_accuracy": 0.891,
+    "validation_macro_f1": 0.8909953520293723,
+    "fit_seconds": 0.0006196999997882813
+  },
+  {
+    "name": "Weighted_kNN",
+    "candidate": 0,
+    "params": {
+      "k": 3,
+      "weighted": true
+    },
+    "seed": 20261014,
+    "validation_accuracy": 0.962,
+    "validation_macro_f1": 0.9621552789216874,
+    "fit_seconds": 0.0003245000002607412
+  },
+  {
+    "name": "Weighted_kNN",
+    "candidate": 1,
+    "params": {
+      "k": 5,
+      "weighted": true
+    },
+    "seed": 20261014,
+    "validation_accuracy": 0.962,
+    "validation_macro_f1": 0.9619539337980625,
+    "fit_seconds": 0.00031459999991056975
+  },
+  {
+    "name": "Gaussian_LDA",
+    "candidate": 0,
+    "params": {
+      "shrink": 0.1
+    },
+    "seed": 20261014,
+    "validation_accuracy": 0.936,
+    "validation_macro_f1": 0.9357460516712843,
+    "fit_seconds": 0.003963599999678991
+  },
+  {
+    "name": "Gaussian_LDA",
+    "candidate": 1,
+    "params": {
+      "shrink": 0.3
+    },
+    "seed": 20261014,
+    "validation_accuracy": 0.931,
+    "validation_macro_f1": 0.9307503190619902,
+    "fit_seconds": 0.003446199999871169
+  },
+  {
+    "name": "Softmax",
+    "candidate": 0,
+    "params": {
+      "reg": 0.001,
+      "epochs": 80,
+      "seed": 20261014
+    },
+    "seed": 20261014,
+    "validation_accuracy": 0.949,
+    "validation_macro_f1": 0.9486349917278813,
+    "fit_seconds": 0.6194156999999905
+  },
+  {
+    "name": "Softmax",
+    "candidate": 1,
+    "params": {
+      "reg": 0.01,
+      "epochs": 80,
+      "seed": 20261014
+    },
+    "seed": 20261014,
+    "validation_accuracy": 0.939,
+    "validation_macro_f1": 0.9387250540479837,
+    "fit_seconds": 0.5539616999999453
+  },
+  {
+    "name": "MLP",
+    "candidate": 0,
+    "params": {
+      "hidden": 96,
+      "reg": 0.0001,
+      "epochs": 80,
+      "seed": 20261014
+    },
+    "seed": 20261014,
+    "validation_accuracy": 0.966,
+    "validation_macro_f1": 0.9659727019611166,
+    "fit_seconds": 2.6643072000001666
+  },
+  {
+    "name": "MLP",
+    "candidate": 1,
+    "params": {
+      "hidden": 96,
+      "reg": 0.001,
+      "epochs": 80,
+      "seed": 20261014
+    },
+    "seed": 20261014,
+    "validation_accuracy": 0.967,
+    "validation_macro_f1": 0.9670060789466893,
+    "fit_seconds": 3.0665078000001813
+  }
+]

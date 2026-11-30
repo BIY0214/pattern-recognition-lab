@@ -1,0 +1,148 @@
+{
+  "Ext_KMeans_Prototype": {
+    "params": {
+      "prototypes": 10,
+      "seed": 20261022
+    },
+    "validation_accuracy": 0.944
+  },
+  "Ext_LVQ": {
+    "params": {
+      "prototypes": 10,
+      "epochs": 30,
+      "seed": 20261022
+    },
+    "validation_accuracy": 0.947
+  },
+  "Ext_Nearest_Subspace": {
+    "params": {
+      "rank": 8
+    },
+    "validation_accuracy": 0.961
+  },
+  "Ext_GMM": {
+    "params": {
+      "components": 4,
+      "reg": 0.01,
+      "seed": 20261022
+    },
+    "validation_accuracy": 0.956
+  },
+  "Ext_Logistic_OVR": {
+    "params": {
+      "reg": 0.0001,
+      "seed": 20261022
+    },
+    "validation_accuracy": 0.945
+  },
+  "Ext_Passive_Aggressive": {
+    "params": {
+      "C": 0.01,
+      "seed": 20261022
+    },
+    "validation_accuracy": 0.941
+  },
+  "Ext_Kernel_Perceptron": {
+    "params": {
+      "gamma": 2.0,
+      "per_class": 60,
+      "seed": 20261022
+    },
+    "validation_accuracy": 0.917
+  },
+  "Ext_Kernel_Fisher": {
+    "params": {
+      "gamma": 0.5,
+      "reg": 0.01,
+      "per_class": 40,
+      "seed": 20261022
+    },
+    "validation_accuracy": 0.929
+  },
+  "Ext_AdaBoost_SAMME": {
+    "params": {
+      "rounds": 160
+    },
+    "validation_accuracy": 0.822
+  },
+  "Ext_Bagging_CART": {
+    "params": {
+      "trees": 15,
+      "max_depth": 12,
+      "seed": 20261022
+    },
+    "validation_accuracy": 0.89
+  },
+  "Ext_Extra_Trees": {
+    "params": {
+      "trees": 61,
+      "seed": 20261022
+    },
+    "validation_accuracy": 0.947
+  },
+  "Ext_Gradient_Boosting": {
+    "params": {
+      "rounds": 120,
+      "depth": 2
+    },
+    "validation_accuracy": 0.875
+  },
+  "Ext_RBF_Network": {
+    "params": {
+      "centers": 180,
+      "gamma": 1.0,
+      "reg": 1e-05,
+      "seed": 20261022
+    },
+    "validation_accuracy": 0.96
+  },
+  "Ext_ELM": {
+    "params": {
+      "hidden": 384,
+      "reg": 0.0001,
+      "seed": 20261022
+    },
+    "validation_accuracy": 0.954
+  },
+  "Ext_RFF_Ridge": {
+    "params": {
+      "hidden": 384,
+      "reg": 1e-05,
+      "gamma": 1.0,
+      "seed": 20261022
+    },
+    "validation_accuracy": 0.953
+  },
+  "Ext_CRC": {
+    "params": {
+      "per_class": 30,
+      "reg": 0.001,
+      "seed": 20261022
+    },
+    "validation_accuracy": 0.896
+  },
+  "Ext_SRC": {
+    "params": {
+      "per_class": 30,
+      "reg": 0.01,
+      "iterations": 160,
+      "seed": 20261022
+    },
+    "validation_accuracy": 0.911
+  },
+  "Ext_Multinomial_NB": {
+    "params": {
+      "alpha": 0.1
+    },
+    "validation_accuracy": 0.896
+  },
+  "Ext_NMF": {
+    "params": {
+      "rank": 12,
+      "iterations": 100,
+      "inference_iterations": 100,
+      "seed": 20261022
+    },
+    "validation_accuracy": 0.961
+  }
+}

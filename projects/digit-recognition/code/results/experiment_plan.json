@@ -1,0 +1,380 @@
+{
+  "seed": 20261014,
+  "train_per_class": 76,
+  "validation_per_class": 25,
+  "test_per_class": 25,
+  "primary_feature": "centered HOG -> train-fitted PCA48 -> single global RMS scaling",
+  "candidate_grids": [
+    {
+      "name": "Centroid",
+      "class": "Centroid",
+      "grid": [
+        {}
+      ]
+    },
+    {
+      "name": "1NN",
+      "class": "KNN",
+      "grid": [
+        {
+          "k": 1
+        }
+      ]
+    },
+    {
+      "name": "kNN",
+      "class": "KNN",
+      "grid": [
+        {
+          "k": 3
+        },
+        {
+          "k": 5
+        },
+        {
+          "k": 7
+        },
+        {
+          "k": 11
+        }
+      ]
+    },
+    {
+      "name": "Weighted_kNN",
+      "class": "KNN",
+      "grid": [
+        {
+          "k": 3,
+          "weighted": true
+        },
+        {
+          "k": 5,
+          "weighted": true
+        },
+        {
+          "k": 7,
+          "weighted": true
+        },
+        {
+          "k": 11,
+          "weighted": true
+        }
+      ]
+    },
+    {
+      "name": "Gaussian_NB",
+      "class": "GaussianNB",
+      "grid": [
+        {
+          "smoothing": 0.001
+        },
+        {
+          "smoothing": 0.01
+        },
+        {
+          "smoothing": 0.1
+        }
+      ]
+    },
+    {
+      "name": "Bernoulli_NB",
+      "class": "BernoulliNB",
+      "grid": [
+        {
+          "threshold": 0.1
+        },
+        {
+          "threshold": 0.2
+        },
+        {
+          "threshold": 0.35
+        }
+      ]
+    },
+    {
+      "name": "Gaussian_LDA",
+      "class": "GaussianDA",
+      "grid": [
+        {
+          "shrink": 0.01
+        },
+        {
+          "shrink": 0.1
+        },
+        {
+          "shrink": 0.3
+        }
+      ]
+    },
+    {
+      "name": "Gaussian_QDA",
+      "class": "GaussianDA",
+      "grid": [
+        {
+          "quadratic": true,
+          "shrink": 0.1
+        },
+        {
+          "quadratic": true,
+          "shrink": 0.3
+        },
+        {
+          "quadratic": true,
+          "shrink": 0.6
+        }
+      ]
+    },
+    {
+      "name": "Fisher_OVO",
+      "class": "FisherOVO",
+      "grid": [
+        {
+          "shrink": 0.01
+        },
+        {
+          "shrink": 0.1
+        },
+        {
+          "shrink": 0.3
+        }
+      ]
+    },
+    {
+      "name": "Perceptron",
+      "class": "Perceptron",
+      "grid": [
+        {
+          "averaged": false,
+          "epochs": 30
+        },
+        {
+          "averaged": false,
+          "epochs": 60
+        }
+      ]
+    },
+    {
+      "name": "Averaged_Perceptron",
+      "class": "Perceptron",
+      "grid": [
+        {
+          "epochs": 30
+        },
+        {
+          "epochs": 60
+        }
+      ]
+    },
+    {
+      "name": "LMSE",
+      "class": "LMSE",
+      "grid": [
+        {
+          "reg": 0.01
+        },
+        {
+          "reg": 0.1
+        },
+        {
+          "reg": 1.0
+        },
+        {
+          "reg": 10.0
+        }
+      ]
+    },
+    {
+      "name": "Ho_Kashyap",
+      "class": "HoKashyap",
+      "grid": [
+        {
+          "epochs": 100
+        },
+        {
+          "epochs": 200
+        }
+      ]
+    },
+    {
+      "name": "Softmax",
+      "class": "SoftmaxRegression",
+      "grid": [
+        {
+          "reg": 0.0001
+        },
+        {
+          "reg": 0.001
+        },
+        {
+          "reg": 0.01
+        }
+      ]
+    },
+    {
+      "name": "Linear_SVM",
+      "class": "LinearSVM",
+      "grid": [
+        {
+          "reg": 0.0001
+        },
+        {
+          "reg": 0.001
+        },
+        {
+          "reg": 0.01
+        }
+      ]
+    },
+    {
+      "name": "RBF_SVM_SMO",
+      "class": "RBFSVM",
+      "grid": [
+        {
+          "C": 1.0,
+          "gamma": 0.25
+        },
+        {
+          "C": 1.0,
+          "gamma": 0.5
+        },
+        {
+          "C": 1.0,
+          "gamma": 1.0
+        },
+        {
+          "C": 5.0,
+          "gamma": 0.25
+        },
+        {
+          "C": 5.0,
+          "gamma": 0.5
+        },
+        {
+          "C": 5.0,
+          "gamma": 1.0
+        }
+      ]
+    },
+    {
+      "name": "Parzen",
+      "class": "Parzen",
+      "grid": [
+        {
+          "bandwidth": 0.15
+        },
+        {
+          "bandwidth": 0.3
+        },
+        {
+          "bandwidth": 0.6
+        },
+        {
+          "bandwidth": 1.0
+        }
+      ]
+    },
+    {
+      "name": "RBF_Kernel_Ridge",
+      "class": "KernelRidge",
+      "grid": [
+        {
+          "reg": 0.001,
+          "gamma": 0.5
+        },
+        {
+          "reg": 0.001,
+          "gamma": 1.0
+        },
+        {
+          "reg": 0.01,
+          "gamma": 0.5
+        },
+        {
+          "reg": 0.01,
+          "gamma": 1.0
+        },
+        {
+          "reg": 0.1,
+          "gamma": 0.5
+        },
+        {
+          "reg": 0.1,
+          "gamma": 1.0
+        }
+      ]
+    },
+    {
+      "name": "CART",
+      "class": "CART",
+      "grid": [
+        {
+          "max_depth": 5
+        },
+        {
+          "max_depth": 10
+        },
+        {
+          "max_depth": 15
+        }
+      ]
+    },
+    {
+      "name": "Random_Forest",
+      "class": "RandomForest",
+      "grid": [
+        {
+          "trees": 15
+        },
+        {
+          "trees": 31
+        }
+      ]
+    },
+    {
+      "name": "MLP",
+      "class": "MLP",
+      "grid": [
+        {
+          "hidden": 48,
+          "reg": 0.0001
+        },
+        {
+          "hidden": 48,
+          "reg": 0.001
+        },
+        {
+          "hidden": 96,
+          "reg": 0.0001
+        },
+        {
+          "hidden": 96,
+          "reg": 0.001
+        }
+      ]
+    }
+  ],
+  "selection": "maximum validation accuracy; exact ties use first candidate; refit train+validation",
+  "feature_ablation": "validation only; kNN k3 fixed; does not change primary benchmark",
+  "robustness": [
+    "shift right 2 pixels",
+    "rotation +15 degrees",
+    "Gaussian noise sigma .15",
+    "central 6x6 occlusion"
+  ],
+  "stability_seeds": [
+    20261015,
+    20261016,
+    20261017,
+    20261018,
+    20261019
+  ],
+  "stability_models": [
+    "Weighted_kNN",
+    "Gaussian_LDA",
+    "Linear_SVM",
+    "RBF_SVM_SMO",
+    "MLP"
+  ],
+  "ensemble": "top 3 validation-ranked distinct primary models, excluding 1NN/kNN duplicate variants; hard vote",
+  "MNIST_extension": "separate official IDX source, stratified 5000 train 1000 validation, official 10000 test; no teacher mixing"
+}
